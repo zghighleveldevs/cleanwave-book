@@ -6,6 +6,7 @@
  */
 var GHL_WEBHOOK_URL = 'https://services.leadconnectorhq.com/hooks/JgqazA9K8zxUtR2rZezR/webhook-trigger/d50bf8da-8275-4fed-9d60-32f199e4148f';
 var BOOKING_PAGE = 'book.html';
+var META_PIXEL_ID = '2167395890811356';
 
 (function () {
   var form = document.getElementById('qf');
@@ -146,12 +147,41 @@ var BOOKING_PAGE = 'book.html';
     btn.disabled = true;
     btn.textContent = 'Sending…';
 
-    if (!GHL_WEBHOOK_URL) { window.location.href = next; return; }
+    // Meta Pixel: report the submission as a Lead. The same event_id goes to GHL so a
+    // server-side (Conversions API) Lead can be de-duplicated against this one later.
+    var eventId = 'lead_' + Date.now() + '_' + Math.random().toString(36).slice(2, 10);
+    data.event_id = eventId;
+    if (page.get('fbclid')) data.fbclid = page.get('fbclid');
+    if (typeof window.fbq === 'function') {
+      // Advanced matching: the Pixel hashes these in the browser before sending them to Meta.
+      var digits = data.phone.replace(/\D/g, '');
+      if (digits.length === 10) digits = '1' + digits;
+      window.fbq('init', META_PIXEL_ID, {
+        em: data.email.toLowerCase(), ph: digits,
+        fn: data.first_name.toLowerCase(), ln: data.last_name.toLowerCase(),
+        zp: data.postal_code, country: 'us'
+      });
+      window.fbq('track', 'Lead', {
+        content_name: 'Walkthrough Funnel',
+        content_category: data.facility || 'Commercial cleaning'
+      }, { eventID: eventId });
+    }
+
+    // Leave the page only after the webhook finishes (or 4 s), and never sooner than
+    // 600 ms, so the Pixel request has time to go out.
+    var started = Date.now(), left = false;
+    function go() {
+      if (left) return;
+      var wait = Math.max(0, 600 - (Date.now() - started));
+      setTimeout(function () { if (left) return; left = true; window.location.href = next; }, wait);
+    }
+    setTimeout(go, 4000);
+    if (!GHL_WEBHOOK_URL) { go(); return; }
     fetch(GHL_WEBHOOK_URL, {
       method: 'POST', keepalive: true,
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(data)
-    }).catch(function () {}).then(function () { window.location.href = next; });
+    }).catch(function () {}).then(go);
   });
 })();
 
