@@ -143,11 +143,7 @@ var META_PIXEL_ID = '2167395890811356';
     });
     var next = BOOKING_PAGE + '?' + q.toString();
 
-    var btn = f.querySelector('button[type="submit"]');
-    btn.disabled = true;
-    btn.textContent = 'Sending…';
-
-    // Meta Pixel: report the submission as a Lead. The same event_id goes to GHL so a
+    // Meta Pixel: report the submission as a Lead the moment the button is clicked. The same event_id goes to GHL so a
     // server-side (Conversions API) Lead can be de-duplicated against this one later.
     var eventId = 'lead_' + Date.now() + '_' + Math.random().toString(36).slice(2, 10);
     data.event_id = eventId;
@@ -167,21 +163,12 @@ var META_PIXEL_ID = '2167395890811356';
       }, { eventID: eventId });
     }
 
-    // Leave the page only after the webhook finishes (or 4 s), and never sooner than
-    // 600 ms, so the Pixel request has time to go out.
-    var started = Date.now(), left = false;
-    function go() {
-      if (left) return;
-      var wait = Math.max(0, 600 - (Date.now() - started));
-      setTimeout(function () { if (left) return; left = true; window.location.href = next; }, wait);
+    // Hand the lead to the booking page (it posts it to GHL) and go there immediately.
+    try { sessionStorage.setItem('cw_pending_lead', JSON.stringify({ url: GHL_WEBHOOK_URL, data: data })); }
+    catch (err) {
+      if (GHL_WEBHOOK_URL) fetch(GHL_WEBHOOK_URL, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) }).catch(function () {});
     }
-    setTimeout(go, 4000);
-    if (!GHL_WEBHOOK_URL) { go(); return; }
-    fetch(GHL_WEBHOOK_URL, {
-      method: 'POST', keepalive: true,
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(data)
-    }).catch(function () {}).then(go);
+    window.location.href = next;
   });
 })();
 

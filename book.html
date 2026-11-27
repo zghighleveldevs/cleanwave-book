@@ -85,6 +85,13 @@ fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2167395890811356&amp;ev=PageView&amp;noscript=1"></noscript>
 <!-- End Meta Pixel -->
+<script>
+// Sends the quote that was just submitted to GoHighLevel. The form saves it and opens this page
+// instantly, so the visitor never waits; the lead is delivered here, once, while they pick a time.
+(function(){var raw=null;try{raw=sessionStorage.getItem('cw_pending_lead');sessionStorage.removeItem('cw_pending_lead');}catch(e){}
+if(!raw)return;var p;try{p=JSON.parse(raw);}catch(e){return;}
+if(p&&p.url&&p.data)fetch(p.url,{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify(p.data)}).catch(function(){});})();
+</script>
 </head>
 <body>
 
