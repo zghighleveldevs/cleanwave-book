@@ -3,322 +3,203 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Commercial Cleaning Walkthrough · CleanWave KC</title>
-<meta name="description" content="Book a free 30-minute walkthrough with the owner of CleanWave KC. Reliable, insured commercial cleaning across the Kansas City metro, with a fixed monthly price in 48 hours.">
+<title>Get Your Commercial Cleaning Price · CleanWave KC</title>
+<meta name="description" content="Recurring commercial cleaning for Kansas City offices and properties. Answer a few quick questions and get your written monthly price within 24 hours.">
+<meta name="robots" content="noindex">
 <link rel="icon" type="image/png" href="img/logo-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="img/cw-justin-144.webp" type="image/webp">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#F5F8FC}
-a{color:#1A64D6}a:hover{color:#0F4AA8}
-.cw{font-family:Inter,system-ui,sans-serif;color:#0B1F3A;background:#F5F8FC;overflow-x:hidden}
-.cw *{box-sizing:border-box}
-.cw h1,.cw h2,.cw h3{font-family:Sora,Inter,sans-serif;margin:0;letter-spacing:-0.02em}
-.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+:root{--navy:#0B1F3A;--navy2:#0E2A4E;--accent:#1A64D6;--accent2:#0F4FB4;--aqua:#5CC6FF;--teal:#12A594;--ink:#0B1F3A;--muted:#4A5B73;--soft:#5A6B82;--line:#E1E8F2;--bg:#F5F8FC;--star:#F5B301}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55;overflow-x:hidden}
+h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif;letter-spacing:-0.02em;margin:0;line-height:1.15}
+p{margin:0}
+a{color:var(--accent)}
+img{max-width:100%}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
 @media (max-width:640px){.wrap{padding:0 16px}}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
 
-/* buttons */
-.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
-.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px -10px var(--accent)}
-.btn-primary:hover{color:#fff;transform:translateY(-2px);box-shadow:0 16px 30px -12px var(--accent)}
-.btn-primary::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:shine 3.6s ease-in-out infinite}
-.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
-.btn-ghost:hover{color:#fff;border-color:#fff;background:rgba(255,255,255,.08)}
-.btn-light{background:#fff;color:#0B1F3A;border:1.5px solid #D5DEEA}
-.btn-light:hover{color:#0B1F3A;border-color:#0B1F3A}
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:12px;border:0;font:700 16px/1 Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .15s,transform .15s,box-shadow .15s}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 12px 24px -12px rgba(26,100,214,.8)}
+.btn-primary:hover{background:var(--accent2)}
+.btn-primary:active{transform:translateY(1px)}
+.btn-light{background:#fff;color:var(--ink);border:1.5px solid #C9D4E3}
+.btn-light:hover{border-color:var(--accent)}
 .btn-block{width:100%}
+.btn:focus-visible,.opt:focus-visible,.inp:focus-visible{outline:3px solid var(--aqua);outline-offset:2px}
 
-/* hero */
-.hero{position:relative;background:#0B1F3A;color:#fff;padding:28px 0 150px;overflow:hidden}
-.hero-grid{display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start;margin-top:56px}
-.hero-copy{flex:1 1 460px;min-width:0;padding-top:12px}
-.hero-form{flex:1 1 440px;min-width:0}
-.h1{font-size:clamp(38px,5vw,62px);line-height:1.04}
-.hl{color:#5CC6FF;position:relative;white-space:nowrap}
-.hl svg{position:absolute;left:0;bottom:-10px;width:100%;height:14px}
-.hl path{stroke-dasharray:320;stroke-dashoffset:320;animation:draw 1.2s .9s ease forwards}
-.bubble{position:absolute;border-radius:50%;border:1.5px solid rgba(92,198,255,.22);background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.10),rgba(255,255,255,0) 60%);animation:float 9s ease-in-out infinite;pointer-events:none}
-.waves{position:absolute;left:0;right:0;bottom:-1px;height:110px;overflow:hidden;pointer-events:none}
-.wave{position:absolute;bottom:0;left:0;width:200%;height:100%;animation:drift 18s linear infinite}
-.wave.w2{animation-duration:11s;animation-direction:reverse;opacity:.55}
+/* ---------- hero ---------- */
+.hero{position:relative;background:radial-gradient(120% 80% at 85% 0%,#163B6E 0%,var(--navy) 60%);color:#fff;padding:0 0 56px;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:56px;background:var(--bg);clip-path:ellipse(75% 100% at 50% 100%)}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;padding-top:6px}
+.brand{display:inline-flex;align-items:center;gap:8px}
+.brand-mark{height:38px;width:auto}
+.brand-word{height:19px;width:auto}
+.top-phone{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,470px);gap:56px;align-items:start;padding-top:36px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--aqua)}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--aqua);box-shadow:0 0 0 4px rgba(92,198,255,.2)}
+.h1{font-size:clamp(28px,4.4vw,50px);font-weight:800;margin-top:14px;text-wrap:balance}
+.h1 em{font-style:normal;color:var(--aqua)}
+.hero-sub{margin-top:18px;font-size:18px;color:#C6D3E6;max-width:520px}
+.owner{display:flex;align-items:center;gap:12px;margin-top:22px}
+.owner img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--aqua);flex:none}
+.owner-name{font-weight:700;font-size:15px;line-height:1.3}
+.owner-rate{display:flex;align-items:center;gap:6px;font-size:14px;color:#C6D3E6;margin-top:2px}
+.stars{color:var(--star);letter-spacing:1px;font-size:14px}
+.hero-points{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:10px;color:#DCE6F3;font-size:16px}
+.hero-points li{display:flex;gap:10px;align-items:flex-start}
+.hero-points svg{flex:none;margin-top:3px}
 
-/* entrance */
-.fu{opacity:0;animation:fadeUp .8s cubic-bezier(.2,.7,.2,1) forwards}
-.d1{animation-delay:.08s}.d2{animation-delay:.18s}.d3{animation-delay:.28s}.d4{animation-delay:.38s}.d5{animation-delay:.5s}.d6{animation-delay:.62s}
-
-/* form card */
-.hero-form{position:relative;perspective:1400px}
-.card-glow{position:relative;z-index:1;border-radius:26px;padding:2px;background:conic-gradient(from var(--ang,0deg),rgba(92,198,255,.9),rgba(26,100,214,.25),rgba(92,198,255,.15),rgba(76,141,240,.9),rgba(92,198,255,.9));animation:spinAng 8s linear infinite;box-shadow:0 50px 90px -40px rgba(0,0,0,.7),0 0 60px -20px rgba(92,198,255,.45);transform-style:preserve-3d;transition:transform .25s ease-out;will-change:transform}
-@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
-@keyframes spinAng{to{--ang:360deg}}
-.card-form{background:#fff;color:#0B1F3A;border-radius:24px;overflow:hidden}
-.cf-head{position:relative;display:flex;align-items:center;gap:12px;padding:24px 26px 20px;background:radial-gradient(120% 140% at 100% 0%,#1F4FA8 0%,#12305F 45%,#0B1F3A 100%);color:#fff;overflow:hidden}
-.cf-head::after{content:"";position:absolute;inset:auto 0 0 0;height:1px;background:linear-gradient(90deg,transparent,rgba(92,198,255,.6),transparent)}
-.cf-head-copy{flex:1 1 auto;min-width:0;position:relative;z-index:1}
-.cf-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#CDEBFF}
-.cf-title{font-size:clamp(22px,2.4vw,27px);line-height:1.15;margin-top:8px !important;color:#fff}
-.cf-badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.cf-badge{font-size:13px;color:#C6D3E6;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:99px;padding:5px 11px}
-.cf-badge b{color:#5CC6FF;font-weight:800}
-.cf-head-art{position:relative;flex:none;transition:transform .4s ease-out;transform-style:preserve-3d;width:128px;height:150px;margin:-14px -10px -24px 0}
-.b3d{width:100%;height:100%;overflow:visible;animation:bob 5s ease-in-out infinite;filter:drop-shadow(0 18px 18px rgba(0,0,0,.35))}
-.b3d-shadow{transform-origin:120px 282px;animation:shadowPulse 5s ease-in-out infinite}
-.b3d-shine{animation:shineSweep 4.5s ease-in-out infinite}
-.w3d{fill:#5CC6FF;animation:winGlow 3s ease-in-out infinite}
-.cf-body{padding:22px 26px 26px}
-@media (max-width:640px){.cf-head{padding:20px 18px 16px}.cf-body{padding:18px 16px 22px}.cf-head-art{width:96px;height:112px;margin-right:-6px}}
-@media (max-width:380px){.cf-head-art{display:none}}
-.cf-sub{font-size:20px !important;line-height:1.2}
-.cf-trust{display:flex;align-items:center;justify-content:center;gap:8px;margin:-6px 0 0;font-size:13px;color:#5A6B82}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-
-.stepper{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.sp{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:#7A8AA0;transition:color .3s}
-.sp-n{flex:none;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;background:#EEF2F8;color:#7A8AA0;transition:all .35s cubic-bezier(.2,1.4,.4,1)}
-.sp-on{color:#0B1F3A}.sp-on .sp-n{background:var(--accent);color:#fff;transform:scale(1.08);box-shadow:0 6px 14px -6px var(--accent)}
-.sp-done{color:#0F766E}.sp-done .sp-n{background:#12A594;color:#fff}
-.track{height:6px;background:#E8EEF6;border-radius:99px;overflow:hidden}
-.bar{height:100%;background:linear-gradient(90deg,var(--accent),#4C8DF0,#5CC6FF);background-size:200% 100%;border-radius:99px;transition:width .6s cubic-bezier(.2,.7,.2,1);animation:barFlow 3s linear infinite}
-
-.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-@media (max-width:520px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.tile,.chip{position:relative;font-family:inherit;font-size:14px;font-weight:600;color:#0B1F3A;background:#F7F9FD;border:1.5px solid #DCE4EF;border-radius:14px;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,border-color .2s,background .2s;text-align:left}
-.tile{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-height:96px;padding:14px 12px 12px;line-height:1.25}
-.tile-ic{width:38px;height:38px;border-radius:11px;display:flex;align-items:center;justify-content:center;background:#fff;color:var(--accent);box-shadow:0 1px 0 #DCE4EF,0 6px 12px -8px rgba(11,31,58,.35);transition:transform .35s cubic-bezier(.2,1.4,.4,1),background .2s,color .2s}
-.tile-res .tile-ic{color:#8A6A3D}
-.tile:hover,.chip:hover{border-color:#9DBCF0;transform:translateY(-3px);box-shadow:0 14px 22px -16px rgba(11,31,58,.45);background:#fff}
-.tile:hover .tile-ic{transform:translateY(-2px) rotate(-6deg) scale(1.06)}
-.tick{position:absolute;top:9px;right:9px;width:20px;height:20px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;transform:scale(0);transition:transform .35s cubic-bezier(.2,1.6,.4,1)}
-.tile-on,.chip-on{background:#EEF5FF;border-color:var(--accent);box-shadow:0 0 0 3px rgba(26,100,214,.14),0 14px 24px -18px var(--accent);color:#0B1F3A}
-.tile-on .tick{transform:scale(1)}
-.tile-on .tile-ic{background:var(--accent);color:#fff;transform:scale(1.08)}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{min-height:44px;padding:0 14px;text-align:center}
-.chips-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
-.chip-card{display:flex;align-items:center;gap:10px;text-align:left;min-height:56px;padding:8px 12px}
-.chip-t{display:block;font-size:14px;font-weight:700;line-height:1.2}
-.chip-s{display:block;font-size:12px;font-weight:500;color:#5A6B82;margin-top:2px}
-.radio{flex:none;width:18px;height:18px;border-radius:50%;border:2px solid #B8C6DA;background:#fff;transition:all .25s ease}
-.chip-on .radio{border-color:var(--accent);box-shadow:inset 0 0 0 4px #fff;background:var(--accent)}
-
-@media (max-width:520px){.tile{flex-direction:row;align-items:center;min-height:62px;padding:10px 30px 10px 10px;gap:10px;font-size:13.5px}.tile-ic{width:34px;height:34px;flex:none}.tick{top:50%;margin-top:-10px;right:8px}.sp-t{font-size:12px;white-space:nowrap}.sp:not(.sp-on) .sp-t{display:none}.stepper{grid-template-columns:auto auto auto;justify-content:space-between}}
-
-/* one question per screen */
-.q{margin-top:20px;display:grid;gap:18px}
-.q-title{font-size:21px !important;line-height:1.25;margin:0}
-.q-hint{margin:6px 0 0;font-size:14px;color:#5A6B82}
-.q-count{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px;font-size:13px;font-weight:700;color:#33465F}
-.q-count #qf-pct{font-weight:600;color:#5A6B82}
-.q-cards{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
-.q-cards .chip-card{min-height:64px}
-.q-cards-2 .chip-card{min-height:84px}
+/* ---------- form card ---------- */
+.card{background:#fff;color:var(--ink);border-radius:20px;box-shadow:0 30px 60px -28px rgba(3,12,28,.65);padding:24px}
+.qf-progress{margin-bottom:16px}
+.qf-count{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;font-weight:700;color:#33465F}
+.qf-count span+span{font-weight:600;color:var(--soft)}
+.track{height:6px;border-radius:99px;background:#E7EEF7;overflow:hidden;margin-top:8px}
+.bar{height:100%;width:12.5%;border-radius:99px;background:linear-gradient(90deg,var(--aqua),var(--accent));transition:width .35s ease}
+.q{display:grid;gap:14px}
+.q[hidden]{display:none}
+.q-title{font-size:21px;font-weight:700}
+.q-hint{font-size:14px;color:var(--soft);margin-top:4px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.opts-1{grid-template-columns:1fr}
+.opt{position:relative;display:flex;align-items:center;gap:10px;min-height:52px;padding:8px 12px;border:1.5px solid #D5DFEC;border-radius:12px;background:#fff;color:var(--ink);font:600 15px/1.25 Inter,system-ui,sans-serif;text-align:left;cursor:pointer;transition:border-color .15s,background .15s,box-shadow .15s;-webkit-tap-highlight-color:transparent}
+.opt:hover{border-color:var(--accent);background:#F7FAFF}
+.opt.on{border-color:var(--accent);background:#EEF5FF;box-shadow:0 0 0 3px rgba(26,100,214,.15)}
+.opt svg{flex:none;color:var(--accent)}
+.opt small{display:block;font-weight:500;font-size:13px;color:var(--soft);margin-top:2px}
+.opt-res{border-style:dashed}
 .q-nav{display:flex;align-items:center;gap:10px}
-.q-back{min-height:48px;padding:0 16px;gap:6px;font-size:14px}
+.q-back{min-height:48px;padding:0 14px;font-size:14px;gap:6px}
 .q-tip{margin-left:auto;font-size:13px;color:#7A8AA0}
-.q-zip{position:relative;max-width:280px}
-.q-zip svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--accent)}
-.inp-lg{min-height:58px;padding-left:46px;font-size:20px;font-weight:700;letter-spacing:.08em}
-.q-contact{display:grid;gap:14px}
-.q-zip .inp.inp-lg{padding-left:48px}
-@media (max-width:520px){.q-cards{grid-template-columns:1fr !important}.q-tip{display:none}}
+.lbl{display:block;font-size:14px;font-weight:600;color:#33465F;margin-bottom:6px}
+.lbl i{font-style:normal;font-weight:500;color:var(--soft)}
+.inp{width:100%;min-height:50px;padding:0 14px;font:16px Inter,system-ui,sans-serif;color:var(--ink);background:#fff;border:1.5px solid #C9D4E3;border-radius:10px}
+.inp:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px rgba(26,100,214,.15)}
+.zip{position:relative;max-width:260px}
+.zip svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--accent)}
+.zip .inp{padding-left:46px;font-size:20px;font-weight:700;letter-spacing:.08em;min-height:56px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact{display:grid;gap:12px}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:12px;line-height:1.5;color:var(--soft);cursor:pointer}
+.consent input{width:18px;height:18px;margin:2px 0 0;flex:none;accent-color:var(--accent)}
+.err{margin:0;font-size:14px;font-weight:600;color:#C2261A}
+.foot-note{font-size:13px;color:var(--soft);text-align:center}
+.foot-note svg{vertical-align:-2px;margin-right:5px}
+.res{text-align:center;padding:6px 0}
+.res-ic{width:60px;height:60px;margin:0 auto;border-radius:50%;background:#FFF4E5;color:#B54708;display:flex;align-items:center;justify-content:center}
+.card-trust{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;font-weight:600;color:#33465F}
+.card-trust span{display:inline-flex;align-items:center;gap:6px}
+.stepin{animation:stepIn .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes stepIn{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
 
-/* ---- Google reviews ---- */
-.hero-rating{display:inline-flex;align-items:center;gap:10px;margin-top:20px;padding:10px 16px;border-radius:99px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);color:#C6D3E6;text-decoration:none;font-size:15px;min-height:44px;transition:background .2s,transform .2s}
-.hero-rating:hover{background:rgba(255,255,255,.12);color:#fff;transform:translateY(-2px)}
-.hero-rating strong{color:#fff}
-.hr-stars{display:inline-flex;gap:1px}
-.rev-sec{position:relative;overflow:hidden;background:radial-gradient(90% 70% at 85% 0%,#163B78 0%,#0B1F3A 55%,#081830 100%);color:#fff;padding:110px 0 100px}
-@media (max-width:640px){.rev-sec{padding:72px 0 64px}}
-.rev-head{display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:space-between}
-.g-chip{margin-left:auto;font-size:11px;font-weight:700;letter-spacing:.04em;color:#4A5B73;background:#EEF2F8;border-radius:99px;padding:4px 9px}
-
-/* 3D spinning rating coin */
-.coin-stage{position:relative;flex:none;width:230px;height:250px;perspective:900px;margin:0 auto}
-.coin{position:absolute;left:15px;top:0;width:200px;height:200px;transform-style:preserve-3d;animation:coinSpin 9s cubic-bezier(.45,0,.55,1) infinite}
-.coin-face{position:absolute;inset:0;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;backface-visibility:hidden;background:radial-gradient(circle at 32% 28%,#FFF6CC 0%,#FFD45C 30%,#F5B301 62%,#C98A00 100%);box-shadow:inset 0 0 0 8px rgba(255,255,255,.35),inset 0 -14px 26px rgba(120,70,0,.45),inset 0 10px 18px rgba(255,255,255,.55)}
-.coin-front{transform:translateZ(4px)}
-.coin-back{transform:rotateY(180deg) translateZ(4px)}
-.coin-edge{position:absolute;inset:3px;border-radius:50%;background:#A87200}
-.coin-score{font-family:Sora,sans-serif;font-weight:800;font-size:58px;line-height:1;color:#5A3A00;text-shadow:0 2px 0 rgba(255,255,255,.55)}
-.coin-stars{display:flex;gap:2px}
-.coin-stars svg path{fill:#7A4E00}
-.coin-lbl{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#6B4500}
-.coin-shadow{position:absolute;left:50%;bottom:0;width:150px;height:22px;margin-left:-75px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.55),transparent);animation:coinShadow 9s cubic-bezier(.45,0,.55,1) infinite}
-@keyframes coinSpin{0%{transform:translateY(0) rotateY(0deg) rotateX(8deg)}25%{transform:translateY(-14px) rotateY(180deg) rotateX(-6deg)}50%{transform:translateY(0) rotateY(180deg) rotateX(8deg)}75%{transform:translateY(-14px) rotateY(360deg) rotateX(-6deg)}100%{transform:translateY(0) rotateY(360deg) rotateX(8deg)}}
-@keyframes coinShadow{0%,50%,100%{transform:scale(1);opacity:1}25%,75%{transform:scale(.8);opacity:.6}}
-
-/* 3D review carousel ring */
-.ring-wrap{margin-top:60px}
-.ring-stage{position:relative;height:370px;perspective:1700px;perspective-origin:50% 30%}
-.ring{position:absolute;left:50%;top:20px;width:340px;height:310px;margin-left:-170px;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.3,.7,.2,1);transform:translateZ(-430px) rotateY(var(--rot,0deg))}
-.rcard{position:absolute;inset:0;box-sizing:border-box;background:#fff;color:#0B1F3A;border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:12px;transform:rotateY(calc(var(--i) * 45deg)) translateZ(430px);backface-visibility:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);transition:opacity .6s,filter .6s;opacity:.35;filter:saturate(.5) brightness(.85)}
-.rcard.is-front{opacity:1;filter:none;box-shadow:0 40px 80px -30px rgba(0,0,0,.75),0 0 0 2px rgba(92,198,255,.6)}
-.rcard-top{display:flex;align-items:center;gap:12px}
-.ravatar{flex:none;width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:17px}
-.ravatar.sm{width:28px;height:28px;font-size:13px}
-.rname{margin:0;font-weight:700;font-size:16px}
-.rwhen{margin:2px 0 0;font-size:13px;color:#5A6B82}
-.rstars{display:flex;gap:2px}
-.rtext{margin:0;font-size:15.5px;line-height:1.6;color:#33465F;overflow:auto}
-.ring-ctrl{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:8px}
-.ring-btn{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,255,255,.3);background:rgba(255,255,255,.06);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s,transform .2s}
-.ring-btn:hover{background:rgba(255,255,255,.16);transform:scale(1.06)}
-.ring-dots{display:flex;gap:8px}
-.ring-dot{width:10px;height:10px;padding:0;border-radius:99px;border:0;background:rgba(255,255,255,.3);cursor:pointer;transition:all .3s;position:relative}
-.ring-dot::before{content:"";position:absolute;inset:-17px -4px}
-.ring-dot.on{width:28px;background:#5CC6FF}
-@media (max-width:760px){
-  .ring-stage{height:auto;perspective:none}
-  .ring{position:relative;left:auto;top:auto;width:auto;height:auto;margin:0;transform:none !important;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 16px 18px;margin:0 -16px;-webkit-overflow-scrolling:touch}
-  .rcard{position:relative;inset:auto;flex:0 0 84%;min-height:300px;transform:none;opacity:1;filter:none;scroll-snap-align:center}
-  .ring-ctrl{display:none}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:18px;padding-top:12px}
+  .hero-sub,.hero-points{display:none}
+  .hero{padding-bottom:40px}
 }
-
-/* review marquee */
-.mq-track{gap:16px;animation-duration:46s}
-.mq-card{margin:0;width:330px;flex:none;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;gap:10px;color:#fff}
-.mq-card blockquote{margin:0;font-size:15px;line-height:1.55;color:#DCE6F5;white-space:normal}
-.mq-card figcaption{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:#fff}
-@media (prefers-reduced-motion: reduce){.coin,.coin-shadow{animation:none}.ring{transition:none}}
-
-/* ---- Industries: 3D glass ---- */
-.glass-sec{position:relative;overflow:hidden;padding:120px 0;background:#081830;color:#fff;isolation:isolate}
-@media (max-width:640px){.glass-sec{padding:76px 0}}
-.gblobs{position:absolute;inset:0;z-index:-2;filter:blur(70px) saturate(1.2);opacity:.75}
-.gblob{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle at 40% 40%,var(--c),transparent 68%);animation:blobMove var(--t) ease-in-out infinite alternate}
-.gblob:nth-child(2){animation-delay:-6s}.gblob:nth-child(3){animation-delay:-12s}.gblob:nth-child(4){animation-delay:-3s}
-@keyframes blobMove{0%{transform:translate(0,0) scale(1)}50%{transform:translate(90px,-60px) scale(1.15)}100%{transform:translate(-70px,50px) scale(.92)}}
-.ggrid-lines{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(70% 60% at 50% 40%,#000,transparent);mask-image:radial-gradient(70% 60% at 50% 40%,#000,transparent)}
-.ggrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:56px;perspective:1400px}
-@media (max-width:980px){.ggrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:640px){.ggrid{grid-template-columns:1fr;gap:18px}}
-.gcard{position:relative;border-radius:26px;transform-style:preserve-3d;transition:transform .35s cubic-bezier(.2,.7,.2,1);will-change:transform;opacity:0;transform:rotateX(18deg) translateY(50px) scale(.96)}
-.gcard.in{animation:gIn .9s cubic-bezier(.2,.7,.2,1) var(--d) forwards}
-@keyframes gIn{to{opacity:1;transform:none}}
-.gcard::before{content:"";position:absolute;inset:0;border-radius:26px;padding:1.5px;background:linear-gradient(140deg,rgba(255,255,255,.55),rgba(255,255,255,.06) 40%,var(--c1) 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;z-index:2}
-.gcard-in{position:relative;height:100%;box-sizing:border-box;border-radius:26px;padding:32px 30px 30px;background:linear-gradient(150deg,rgba(255,255,255,.16),rgba(255,255,255,.04));-webkit-backdrop-filter:blur(22px) saturate(1.4);backdrop-filter:blur(22px) saturate(1.4);box-shadow:0 30px 60px -30px rgba(0,0,0,.65),inset 0 1px 0 rgba(255,255,255,.25);transform-style:preserve-3d;overflow:hidden}
-.gcard-in::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,var(--c1),transparent 70%);opacity:.35;transition:opacity .4s,transform .6s}
-.gcard:hover .gcard-in::after{opacity:.6;transform:scale(1.25)}
-.gicon{position:relative;display:inline-flex;width:68px;height:68px;transform:translateZ(46px);animation:gFloat 5s ease-in-out infinite;animation-delay:calc(var(--d) * 4)}
-.gicon-face{position:absolute;inset:0;border-radius:20px;display:flex;align-items:center;justify-content:center;color:#fff;background:linear-gradient(145deg,var(--c1),var(--c2));box-shadow:0 18px 30px -12px var(--c2),inset 0 2px 0 rgba(255,255,255,.45),inset 0 -6px 12px rgba(0,0,0,.25)}
-.gicon-face svg{filter:drop-shadow(0 2px 2px rgba(0,0,0,.25))}
-.gicon::before{content:"";position:absolute;inset:6px 4px -8px;border-radius:20px;background:var(--c2);opacity:.55;transform:translateZ(-18px);filter:blur(1px)}
-.gicon-shine{position:absolute;inset:0;border-radius:20px;overflow:hidden;pointer-events:none}
-.gicon-shine::after{content:"";position:absolute;top:-30%;left:-80%;width:50%;height:160%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-18deg);animation:iconShine 4.5s ease-in-out infinite;animation-delay:calc(var(--d) * 6)}
-@keyframes gFloat{0%,100%{transform:translateZ(46px) translateY(0) rotate(-2deg)}50%{transform:translateZ(46px) translateY(-8px) rotate(2deg)}}
-@keyframes iconShine{0%,60%{left:-80%}100%{left:140%}}
-.gtitle{position:relative;font-size:21px !important;margin:26px 0 10px !important;color:#fff;transform:translateZ(30px)}
-.gtext{position:relative;margin:0;color:#C9D6EA;line-height:1.65;font-size:16px;transform:translateZ(20px)}
-.gnum{position:absolute;right:24px;top:22px;font-family:Sora,sans-serif;font-weight:800;font-size:64px;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.14);transform:translateZ(10px);pointer-events:none}
-.gsheen{position:absolute;inset:0;border-radius:26px;pointer-events:none;z-index:3;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.18),transparent 45%);opacity:0;transition:opacity .3s}
-.gcard:hover .gsheen{opacity:1}
-@media (prefers-reduced-motion: reduce){.gcard{opacity:1;transform:none}.gcard.in{animation:none}.gblob,.gicon,.gicon-shine::after{animation:none}}
-/* 3D scene around the card */
-.scene{position:absolute;inset:0;pointer-events:none;z-index:2;transition:transform .4s ease-out}
-.bub3d{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff 0 7%,rgba(255,255,255,.75) 10%,rgba(191,243,236,.35) 32%,rgba(76,141,240,.22) 62%,rgba(255,255,255,.55) 92%,rgba(255,255,255,.85) 100%);box-shadow:inset -8px -12px 22px rgba(26,100,214,.35),inset 6px 6px 14px rgba(255,255,255,.55),0 18px 30px -18px rgba(0,0,0,.5);animation:bubble 7s ease-in-out infinite;backdrop-filter:blur(1px)}
-.bub3d::after{content:"";position:absolute;left:22%;top:16%;width:26%;height:16%;border-radius:50%;background:rgba(255,255,255,.9);transform:rotate(-30deg);filter:blur(.5px)}
-.spark{position:absolute;color:#fff;animation:twinkle 2.6s ease-in-out infinite}
-.spark svg{width:100%;height:100%;display:block}
-.spray3d{position:absolute;left:-74px;bottom:70px;width:84px;height:140px;transform-origin:50% 90%;animation:sprayBob 6s ease-in-out infinite;filter:drop-shadow(0 16px 16px rgba(0,0,0,.35))}
-.mist{animation:mist 2.2s ease-out infinite}
-@media (max-width:1180px){.spray3d{display:none}}
-@media (max-width:640px){.bub3d:nth-child(1){left:-14px;top:-24px;width:60px !important;height:60px !important}.bub3d:nth-child(2),.bub3d:nth-child(4){display:none}}
-
-@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-8px) rotate(1deg)}}
-@keyframes shadowPulse{0%,100%{transform:scale(1);opacity:.28}50%{transform:scale(.86);opacity:.18}}
-@keyframes shineSweep{0%,55%{transform:translateX(-120px) skewX(-20deg)}100%{transform:translateX(220px) skewX(-20deg)}}
-@keyframes winGlow{0%,100%{opacity:.55}50%{opacity:1}}
-@keyframes bubble{0%,100%{transform:translate3d(0,0,0) scale(1)}33%{transform:translate3d(6px,-14px,0) scale(1.04)}66%{transform:translate3d(-5px,-6px,0) scale(.97)}}
-@keyframes twinkle{0%,100%{transform:scale(.4) rotate(0deg);opacity:.2}50%{transform:scale(1) rotate(45deg);opacity:1}}
-@keyframes sprayBob{0%,100%{transform:rotate(-8deg) translateY(0)}50%{transform:rotate(4deg) translateY(-10px)}}
-@keyframes mist{0%{opacity:0;transform:translate(0,0)}30%{opacity:1}100%{opacity:0;transform:translate(14px,-6px)}}
-@keyframes barFlow{to{background-position:-200% 0}}
-.lbl{display:block;font-size:13px;font-weight:700;color:#33465F;margin:0 0 8px}
-.inp{width:100%;min-height:48px;padding:0 14px;font-family:inherit;font-size:15px;color:#0B1F3A;background:#fff;border:1.5px solid #C9D4E3;border-radius:10px;transition:border-color .18s, box-shadow .18s}
-.inp:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(26,100,214,.18)}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-@media (max-width:520px){.two{grid-template-columns:1fr}}
-.stepin{animation:stepIn .45s cubic-bezier(.2,.7,.2,1)}
-.err{color:#B42318;font-size:14px;font-weight:600;margin:0}
-.check circle{stroke-dasharray:180;stroke-dashoffset:180;animation:draw .7s ease forwards}
-.check path{stroke-dasharray:50;stroke-dashoffset:50;animation:draw .45s .55s ease forwards}
-.pop{animation:pop .6s cubic-bezier(.2,1.4,.4,1)}
-
-/* trust */
-.trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-@media (max-width:900px){.trust{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.trust-item{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #E1E8F2;border-radius:16px;padding:18px;font-weight:700;font-size:15px}
-.ico{flex:none;width:42px;height:42px;border-radius:12px;background:#EAF2FF;color:var(--accent);display:flex;align-items:center;justify-content:center}
-
-/* sections */
-.sec{padding:96px 0}
-@media (max-width:640px){.sec{padding:64px 0}}
-.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
-.h2{font-size:clamp(30px,3.6vw,46px);line-height:1.1}
-.lead{font-size:18px;line-height:1.6;color:#4A5B73;margin:16px 0 0}
-.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-@media (max-width:900px){.grid3,.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:640px){.grid2,.grid3,.grid4{grid-template-columns:1fr}}
-.card{background:#fff;border:1px solid #E1E8F2;border-radius:20px;padding:30px;transition:transform .25s ease,box-shadow .25s ease,border-color .25s}
-.card:hover{transform:translateY(-6px);box-shadow:0 24px 40px -24px rgba(11,31,58,.35);border-color:#C9D4E3}
-.li{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;margin:0 0 14px}
-.num{font-family:Sora,sans-serif;font-weight:800;font-size:15px;width:44px;height:44px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center}
-.connector{position:absolute;top:22px;left:60px;right:-30px;height:2px;background:repeating-linear-gradient(90deg,#C9D4E3 0 8px,transparent 8px 16px)}
-@media (max-width:900px){.connector{display:none}}
-.promise{background:#0B1F3A;color:#fff;border-radius:20px;padding:28px}
-.promise-big{font-family:Sora,sans-serif;font-weight:800;font-size:40px;color:#5CC6FF;line-height:1}
-
-/* marquee */
-.marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.mtrack{display:flex;gap:12px;width:max-content;animation:marquee 38s linear infinite}
-.marquee:hover .mtrack{animation-play-state:paused}
-.pill{white-space:nowrap;background:#fff;border:1px solid #D5DEEA;border-radius:99px;padding:12px 20px;font-weight:600;font-size:15px}
-
-/* faq */
-.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;background:none;border:0;padding:22px 0;font-family:Sora,sans-serif;font-weight:700;font-size:18px;color:#0B1F3A;text-align:left;cursor:pointer;min-height:44px}
-.faq-ic{flex:none;width:32px;height:32px;border-radius:50%;background:#EAF2FF;color:var(--accent);display:flex;align-items:center;justify-content:center;transition:transform .3s ease}
-.faq-ic.open{transform:rotate(45deg);background:var(--accent);color:#fff}
-.faq-a{margin:0 0 22px;font-size:16px;line-height:1.65;color:#4A5B73;animation:stepIn .35s ease}
-
-/* scroll reveal */
-@supports (animation-timeline: view()){
-  .rv{animation:rvIn linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
+@media (max-width:640px){
+  .topbar{min-height:52px;padding-top:4px}
+  .brand-mark{height:32px}.brand-word{height:16px}
+  .top-phone{font-size:14px}
+  .h1{font-size:27px;margin-top:10px}
+  .eyebrow{font-size:12px}
+  .owner{margin-top:14px}
+  .owner img{width:44px;height:44px}
+  .card{padding:16px 14px;border-radius:18px}
+  .qf-progress{margin-bottom:12px}
+  .q{gap:12px}
+  .q-title{font-size:19px}
+  .opt{font-size:14px;padding:8px 10px;gap:8px}
+  .q-tip{display:none}
 }
+@media (max-width:400px){.opts-wide{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
 
-@keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
-@keyframes rvIn{from{opacity:0;transform:translateY(48px)}to{opacity:1;transform:none}}
-@keyframes stepIn{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-26px)}}
-@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@keyframes draw{to{stroke-dashoffset:0}}
-@keyframes shine{0%,60%{left:-60%}100%{left:130%}}
-@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(92,198,255,.6)}100%{box-shadow:0 0 0 12px rgba(92,198,255,0)}}
-.dot{width:8px;height:8px;border-radius:50%;background:#5CC6FF;animation:pulse 1.8s ease-out infinite}
+/* ---------- sections ---------- */
+.sec{padding:72px 0}
+@media (max-width:640px){.sec{padding:52px 0}}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.h2{font-size:clamp(25px,3.2vw,38px);font-weight:800;margin-top:10px;text-wrap:balance}
+.lead{margin-top:12px;font-size:17px;color:var(--muted);max-width:640px}
+.center{text-align:center}.center .lead{margin-left:auto;margin-right:auto}
+.cta-row{margin-top:32px;text-align:center}
 
-.nomotion *,.nomotion *::after{animation:none !important;transition:none !important}
-.nomotion .fu{opacity:1}
-.nomotion .hl path,.nomotion .check circle,.nomotion .check path{stroke-dashoffset:0}
-@media (prefers-reduced-motion: reduce){
-  .cw *,.cw *::after{animation:none !important;transition:none !important}
-  .cw .fu{opacity:1}
-  .cw .hl path,.cw .check circle,.cw .check path{stroke-dashoffset:0}
-}
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px;counter-reset:s}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 22px 24px}
+.step-n{width:40px;height:40px;border-radius:12px;background:var(--accent);color:#fff;font:800 18px Sora,sans-serif;display:flex;align-items:center;justify-content:center}
+.step h3{font-size:19px;margin-top:16px}
+.step p{margin-top:8px;color:var(--muted);font-size:15px}
+@media (max-width:760px){.steps3{grid-template-columns:1fr;gap:12px}.step{display:grid;grid-template-columns:40px 1fr;gap:4px 14px;padding:18px}.step h3{margin:0;align-self:center}.step p{grid-column:2;margin-top:0}}
 
-.brand-logo{display:inline-flex;align-items:center;gap:10px}
-.brand-mark{height:52px;width:auto;filter:drop-shadow(0 0 14px rgba(55,181,255,.45));transform-origin:55% 55%;animation:markWave 6s ease-in-out infinite}
-.brand-word{height:27px;width:auto;filter:drop-shadow(0 0 10px rgba(55,181,255,.25))}
-@keyframes markWave{0%,100%{transform:rotate(0deg) scale(1)}50%{transform:rotate(-8deg) scale(1.05)}}
-@media (max-width:420px){.brand-mark{height:38px}.brand-word{height:18px}}
-@media (prefers-reduced-motion: reduce){.brand-mark{animation:none}}
-</style>
-<style>[hidden]{display:none !important}
-.rv-js{opacity:0;transform:translateY(44px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
-.rv-js.rv-in{opacity:1;transform:none}
-button:disabled{opacity:.7;cursor:wait}
+.rev-sec{background:var(--navy);color:#fff}
+.rev-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
+.rev-score{display:flex;align-items:center;gap:12px;margin-top:14px}
+.rev-score b{font:800 40px/1 Sora,sans-serif}
+.rev-score .stars{font-size:20px}
+.rev-score small{display:block;font-size:14px;color:#C6D3E6}
+.rev-link{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border-radius:12px;border:1.5px solid rgba(255,255,255,.35);color:#fff;font-weight:700;font-size:15px;text-decoration:none}
+.rev-link:hover{border-color:#fff}
+.rev-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(280px,340px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:30px;padding:4px 20px 18px;margin-left:-20px;margin-right:-20px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.rev-row::-webkit-scrollbar{height:6px}.rev-row::-webkit-scrollbar-thumb{background:rgba(255,255,255,.25);border-radius:9px}
+.rev{scroll-snap-align:start;display:flex;flex-direction:column;gap:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:20px}
+.rev p{font-size:15px;line-height:1.6;color:#E3EBF6;flex:1}
+.rev-by{display:flex;align-items:center;gap:10px;font-size:14px}
+.rev-av{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;background:var(--accent);flex:none}
+.rev-by small{display:block;color:#9FB2CC;font-size:13px}
+.rev-hint{margin-top:6px;font-size:13px;color:#9FB2CC}
+@media (min-width:1100px){.rev-hint{display:none}}
+@media (max-width:640px){.rev-row{grid-auto-columns:84%;padding:4px 16px 16px;margin-left:-16px;margin-right:-16px}}
+
+.pf{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:32px}
+.pf-col{border-radius:18px;padding:24px}
+.pf-bad{background:#fff;border:1px solid var(--line)}
+.pf-good{background:#EAF7F4;border:1px solid #BFE6DE}
+.pf h3{font-size:18px}
+.pf ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px;font-size:15px}
+.pf li{display:flex;gap:10px;align-items:flex-start}
+.pf li svg{flex:none;margin-top:2px}
+@media (max-width:760px){.pf{grid-template-columns:1fr;gap:12px}}
+
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:30px}
+.who div{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-weight:600;font-size:15px}
+.who svg{flex:none;color:var(--accent)}
+@media (max-width:760px){.who{grid-template-columns:1fr 1fr}}
+@media (max-width:420px){.who{grid-template-columns:1fr}}
+
+.cities{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.cities span{padding:8px 14px;border-radius:99px;background:#fff;border:1px solid var(--line);font-size:14px;font-weight:600;color:#33465F}
+
+.faq{max-width:780px;margin:30px auto 0;display:grid;gap:10px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px}
+.faq summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:56px;padding:14px 18px;font-weight:700;font-size:16px;cursor:pointer}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:10px;height:10px;border-right:2.5px solid var(--accent);border-bottom:2.5px solid var(--accent);transform:rotate(45deg);transition:transform .2s;margin-top:-4px}
+.faq details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+.faq details p{padding:0 18px 18px;color:var(--muted);font-size:15px}
+
+.final{background:var(--navy);color:#fff;text-align:center;padding:72px 0}
+.final .lead{color:#C6D3E6;margin-left:auto;margin-right:auto}
+footer{background:#071629;color:#93A4BC;padding:26px 0 30px;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between}
+footer a{color:#C6D3E6}
+
+/* ---------- sticky mobile bar ---------- */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);box-shadow:0 -10px 30px -18px rgba(11,31,58,.5);transform:translateY(110%);transition:transform .25s ease}
+.sticky.show{transform:none}
+.sticky .btn{flex:1;min-height:50px;padding:0 12px}
+.sticky .btn-light{flex:0 0 auto}
+@media (max-width:760px){.sticky{display:flex}body{padding-bottom:76px}}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none !important;transition:none !important}.rv{opacity:1;transform:none}}
 </style>
 <!-- Meta Pixel -->
 <script>
@@ -334,681 +215,335 @@ fbq('track', 'PageView');
 <!-- End Meta Pixel -->
 </head>
 <body>
-<div class="cw" style="--accent: #1A64D6; width: 100%; min-height: 100vh">
 
-<!-- ================= HERO ================= -->
+<!-- ================= HERO + FORM ================= -->
 <header class="hero">
-  <div class="bubble" style="width: 180px; height: 180px; left: -40px; top: 120px; animation-delay: 0s" aria-hidden="true"></div>
-  <div class="bubble" style="width: 70px; height: 70px; left: 42%; top: 70px; animation-delay: 1.2s; animation-duration: 7s" aria-hidden="true"></div>
-  <div class="bubble" style="width: 120px; height: 120px; right: 6%; top: 40px; animation-delay: 2.4s; animation-duration: 11s" aria-hidden="true"></div>
-  <div class="bubble" style="width: 46px; height: 46px; left: 30%; bottom: 170px; animation-delay: .6s; animation-duration: 6s" aria-hidden="true"></div>
-  <div class="bubble" style="width: 260px; height: 260px; right: -90px; bottom: 60px; animation-delay: 3s; animation-duration: 13s" aria-hidden="true"></div>
-
-  <div class="wrap" style="position: relative; z-index: 1">
-    <div class="fu" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap">
-      <div style="display: flex; align-items: center; gap: 10px">
-        <span class="brand-logo"><img class="brand-mark" src="img/logo-mark.png" alt="" width="43" height="46"><img class="brand-word" src="img/logo-word.png" alt="CleanWave KC" width="199" height="23"></span>
-      </div>
-      <a href="tel:+18160000000" style="display: inline-flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 700; min-height: 44px">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5CC6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>
-        (816) 000-0000
+  <div class="wrap">
+    <div class="topbar">
+      <span class="brand"><img class="brand-mark" src="img/cw-logo-mark.webp" alt="" width="100" height="107"><img class="brand-word" src="img/cw-logo-word.webp" alt="CleanWave KC" width="400" height="46"></span>
+      <a class="top-phone" href="tel:+16204728425" aria-label="Call (620) 472-8425">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5CC6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        (620) 472-8425
       </a>
     </div>
 
     <div class="hero-grid">
-      <div class="hero-copy">
-        <div class="fu d1" style="display: inline-flex; align-items: center; gap: 10px; background: rgba(92,198,255,.12); border: 1px solid rgba(92,198,255,.3); color: #CDEBFF; padding: 8px 14px; border-radius: 99px; font-size: 14px; font-weight: 600">
-          <span class="dot"></span>For Kansas City office &amp; property managers
+      <div>
+        <p class="eyebrow">For Kansas City office &amp; property managers</p>
+        <h1 class="h1" id="hero-h1">Commercial cleaning that shows up. <em>Your price in 24 hours.</em></h1>
+        <script>
+        // Match the headline to the ad the visitor clicked (?v=). Runs before first paint, so there's no flicker.
+        (function(){var H={
+          flashlight:'Found dust? <em>Get a cleaner that works from a checklist.</em>',
+          price:'Your exact monthly cleaning price, <em>in writing, in 24 hours.</em>',
+          stopped:'Stop chasing <em>your cleaning company.</em>',
+          'switch':'Switching cleaners takes 3 steps. <em>Start here.</em>',
+          reviews:'Rated 5.0 on Google <em>by Kansas City businesses.</em>',
+          missed:'Did your cleaning company <em>skip a night</em> this month?',
+          owner:'When you call CleanWave, you get <em>the owner.</em> Not a salesperson.',
+          walkthrough:'One 30-minute walkthrough. <em>Your price in 24 hours.</em>',
+          signs:'Checking your cleaner’s work? <em>It’s time to switch.</em>',
+          monday:'Walk into a <em>spotless office</em> every Monday morning.'};
+          var v=null;try{v=new URLSearchParams(location.search).get('v');}catch(e){}
+          if(v&&H.hasOwnProperty(v.toLowerCase()))document.getElementById('hero-h1').innerHTML=H[v.toLowerCase()];})();
+        </script>
+        <p class="hero-sub">Answer 8 quick questions, meet Justin for a free 30-minute walkthrough, and get a fixed monthly price in writing within 24 hours.</p>
+        <div class="owner">
+          <img src="img/cw-justin-144.webp" alt="Justin Andrade" width="144" height="144">
+          <div>
+            <p class="owner-name">Justin Andrade, Owner</p>
+            <p class="owner-rate"><span class="stars" aria-hidden="true">★★★★★</span><span><strong style="color:#fff">5.0</strong> Google · 14 reviews</span></p>
+          </div>
         </div>
-        <h1 class="h1 fu d2" style="margin-top: 22px">Commercial cleaning that <span class="hl">shows up.<svg viewBox="0 0 300 14" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M3 10C60 3 140 2 297 8" stroke="#5CC6FF" stroke-width="5" stroke-linecap="round"></path></svg></span> Every time.</h1>
-        <p class="fu d3" style="font-size: 19px; line-height: 1.6; color: #C6D3E6; margin: 26px 0 0; max-width: 540px">Most businesses don't switch cleaners over price. They switch because cleanings get missed and nobody calls back. Book a free 30-minute walkthrough and get a fixed monthly price within 48 hours.</p>
-        <ul class="fu d4" style="list-style: none; padding: 0; margin: 30px 0 0; display: grid; gap: 14px">
-          <li style="display: flex; gap: 12px; align-items: center; font-size: 16px; font-weight: 500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5CC6FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>The owner walks your floor, not a salesperson</li>
-          <li style="display: flex; gap: 12px; align-items: center; font-size: 16px; font-weight: 500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5CC6FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>Plans built around your hours, after-hours included</li>
-          <li style="display: flex; gap: 12px; align-items: center; font-size: 16px; font-weight: 500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5CC6FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>Honest pricing: the walkthrough quote is the price</li>
-          <li style="display: flex; gap: 12px; align-items: center; font-size: 16px; font-weight: 500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5CC6FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>No obligation, no pressure</li>
+        <ul class="hero-points">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5CC6FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>The owner walks your building, not a salesperson</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5CC6FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Plans built around your hours, after-hours included</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5CC6FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Fully insured · Locally owned in Olathe, KS</li>
         </ul>
-        <div class="fu d5" style="display: flex; align-items: center; gap: 14px; margin-top: 36px; padding-top: 28px; border-top: 1px solid rgba(255,255,255,.12)">
-          <img src="img/justin.jpg" alt="Justin Andrade" style="width: 56px; height: 56px; border-radius: 50%; object-fit: cover; border: 2px solid #5CC6FF; flex: none">
-          <div style="font-size: 15px; line-height: 1.5; color: #C6D3E6"><strong style="color: #fff">Justin Andrade, Owner</strong><br>Locally owned &amp; operated in Olathe, KS</div>
-        </div>
-        <a class="hero-rating fu d6" href="#reviews">
-          <span class="hr-stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></span>
-          <span><strong>5.0</strong> from 14 Google reviews</span>
-        </a>
       </div>
 
       <!-- ===== QUOTE FORM ===== -->
-      <div class="hero-form fu d4" id="quote">
-        <div class="scene" aria-hidden="true">
-          <span class="bub3d" style="width: 92px; height: 92px; top: -34px; left: -40px; animation-delay: 0s"></span>
-          <span class="bub3d" style="width: 46px; height: 46px; top: 38%; right: -30px; animation-delay: 1.2s; animation-duration: 6s"></span>
-          <span class="bub3d" style="width: 64px; height: 64px; bottom: -26px; right: 22%; animation-delay: 2.1s; animation-duration: 8s"></span>
-          <span class="bub3d" style="width: 28px; height: 28px; bottom: 24%; left: -26px; animation-delay: .6s; animation-duration: 5.5s"></span>
-          <span class="spark" style="top: -18px; right: 30%; width: 22px; height: 22px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z" fill="currentColor"/></svg></span>
-          <span class="spark" style="top: 52%; left: -44px; width: 16px; height: 16px; animation-delay: .8s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z" fill="currentColor"/></svg></span>
-          <span class="spark" style="bottom: -30px; left: 30%; width: 18px; height: 18px; animation-delay: 1.6s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z" fill="currentColor"/></svg></span>
-          <svg class="spray3d" viewBox="0 0 120 200" aria-hidden="true">
-  <defs>
-    <linearGradient id="sb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5FD3C4"/><stop offset=".45" stop-color="#A6DDFF"/><stop offset="1" stop-color="#12A594"/></linearGradient>
-    <linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F6FE0"/><stop offset=".5" stop-color="#6FA2FF"/><stop offset="1" stop-color="#1A4FB0"/></linearGradient>
-  </defs>
-  <ellipse cx="62" cy="192" rx="40" ry="7" fill="#000" opacity=".25"/>
-  <path d="M34 92c0-10 8-18 18-18h20c10 0 18 8 18 18v84c0 8-6 14-14 14H48c-8 0-14-6-14-14z" fill="url(#sb)"/>
-  <rect x="40" y="112" width="44" height="40" rx="8" fill="#fff" opacity=".9"/>
-  <path d="M52 124c3-4 6-4 9 0s6 4 9 0" stroke="#1A64D6" stroke-width="3" fill="none" stroke-linecap="round"/>
-  <path d="M52 136c3-4 6-4 9 0s6 4 9 0" stroke="#12A594" stroke-width="3" fill="none" stroke-linecap="round"/>
-  <rect x="48" y="58" width="28" height="20" rx="4" fill="url(#sh)"/>
-  <path d="M44 30h40c6 0 10 5 10 10v8c0 6-5 10-10 10H52l-8-10z" fill="url(#sh)"/>
-  <path d="M94 38h14v8H94z" fill="#1A4FB0"/>
-  <path d="M50 58c-6 4-8 12-6 22" stroke="#1A4FB0" stroke-width="5" fill="none" stroke-linecap="round"/>
-  <rect x="40" y="92" width="6" height="70" rx="3" fill="#fff" opacity=".45"/>
-  <g class="mist"><circle cx="114" cy="36" r="3" fill="#CDEBFF"/><circle cx="118" cy="46" r="2" fill="#CDEBFF"/><circle cx="112" cy="28" r="2" fill="#fff"/></g>
-</svg>
+      <div id="quote" class="card" style="scroll-margin-top:12px">
+        <div class="qf-progress" id="qf-progress">
+          <div class="qf-count"><span id="qf-steplabel" aria-live="polite">Step 1 of 8</span><span>About 60 seconds</span></div>
+          <div class="track" aria-hidden="true"><div class="bar" id="qf-bar"></div></div>
         </div>
-        <div class="card-glow">
-        <div class="card-form" id="qf-card">
-          <div class="cf-head">
-            <div class="cf-head-copy">
-              <span class="cf-eyebrow"><span class="dot"></span>Free walkthrough quote</span>
-              <h2 class="cf-title">Get your free walkthrough</h2>
-              <div class="cf-badges">
-                <span class="cf-badge"><b>$0</b> cost</span>
-                <span class="cf-badge"><b>30</b> min</span>
-                <span class="cf-badge"><b>48h</b> proposal</span>
-              </div>
-            </div>
-            <div class="cf-head-art">
-              <svg class="b3d" viewBox="0 0 240 300" aria-hidden="true">
-  <defs>
-    <linearGradient id="gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D6E7FF"/><stop offset="1" stop-color="#A9C9FB"/></linearGradient>
-    <linearGradient id="gR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3E7FEA"/><stop offset="1" stop-color="#1A4FB0"/></linearGradient>
-    <linearGradient id="gT" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DDF5F1"/></linearGradient>
-    <linearGradient id="gShine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-    <clipPath id="cR"><polygon points="120.0,120.0 210.0,75.0 210.0,215.0 120.0,260.0"/></clipPath>
-  </defs>
-  <ellipse cx="120" cy="282" rx="86" ry="14" fill="#000" opacity=".28" class="b3d-shadow"/>
-  <polygon fill="url(#gL)" points="30.0,75.0 120.0,120.0 120.0,260.0 30.0,215.0"/>
-  <polygon fill="url(#gR)" points="120.0,120.0 210.0,75.0 210.0,215.0 120.0,260.0"/>
-  <polygon fill="url(#gT)" points="120.0,30.0 210.0,75.0 120.0,120.0 30.0,75.0"/>
-  <polygon fill="#C9ECE6" points="120.0,75.0 138.0,66.0 138.0,52.0 120.0,61.0"/>
-  <polygon fill="#A8DCD3" points="102.0,66.0 120.0,75.0 120.0,61.0 102.0,52.0"/>
-  <polygon fill="#fff" points="102.0,52.0 120.0,43.0 138.0,52.0 120.0,61.0"/>
-  <polygon class="w3d" style="animation-delay:0.00s" points="40.8,100.4 57.0,108.5 57.0,122.5 40.8,114.4"/><polygon class="w3d" style="animation-delay:0.37s" points="65.1,112.5 81.3,120.7 81.3,134.7 65.1,126.5"/><polygon class="w3d" style="animation-delay:0.74s" points="89.4,124.7 105.6,132.8 105.6,146.8 89.4,138.7"/><polygon class="w3d" style="animation-delay:1.11s" points="40.8,124.4 57.0,132.5 57.0,146.5 40.8,138.4"/><polygon class="w3d" style="animation-delay:1.48s" points="65.1,136.6 81.3,144.7 81.3,158.7 65.1,150.6"/><polygon class="w3d" style="animation-delay:1.85s" points="89.4,148.7 105.6,156.8 105.6,170.8 89.4,162.7"/><polygon class="w3d" style="animation-delay:2.22s" points="40.8,148.4 57.0,156.5 57.0,170.5 40.8,162.4"/><polygon class="w3d" style="animation-delay:2.59s" points="65.1,160.6 81.3,168.7 81.3,182.7 65.1,174.6"/><polygon class="w3d" style="animation-delay:2.96s" points="89.4,172.7 105.6,180.8 105.6,194.8 89.4,186.7"/><polygon class="w3d" style="animation-delay:0.33s" points="40.8,172.4 57.0,180.5 57.0,194.5 40.8,186.4"/><polygon class="w3d" style="animation-delay:0.70s" points="65.1,184.6 81.3,192.7 81.3,206.7 65.1,198.6"/><polygon class="w3d" style="animation-delay:1.07s" points="89.4,196.7 105.6,204.8 105.6,218.8 89.4,210.7"/><polygon class="w3d" style="animation-delay:1.44s" points="40.8,196.4 57.0,204.5 57.0,218.5 40.8,210.4"/><polygon class="w3d" style="animation-delay:1.81s" points="65.1,208.6 81.3,216.7 81.3,230.7 65.1,222.6"/><polygon class="w3d" style="animation-delay:2.18s" points="89.4,220.7 105.6,228.8 105.6,242.8 89.4,234.7"/>
-  <polygon fill="#9CC3FF" opacity=".55" points="130.8,134.6 147.0,126.5 147.0,140.5 130.8,148.6"/><polygon fill="#9CC3FF" opacity=".55" points="155.1,122.5 171.3,114.3 171.3,128.3 155.1,136.4"/><polygon fill="#9CC3FF" opacity=".55" points="179.4,110.3 195.6,102.2 195.6,116.2 179.4,124.3"/><polygon fill="#9CC3FF" opacity=".55" points="130.8,158.6 147.0,150.5 147.0,164.5 130.8,172.6"/><polygon fill="#9CC3FF" opacity=".55" points="155.1,146.4 171.3,138.3 171.3,152.3 155.1,160.4"/><polygon fill="#9CC3FF" opacity=".55" points="179.4,134.3 195.6,126.2 195.6,140.2 179.4,148.3"/><polygon fill="#9CC3FF" opacity=".55" points="130.8,182.6 147.0,174.5 147.0,188.5 130.8,196.6"/><polygon fill="#9CC3FF" opacity=".55" points="155.1,170.4 171.3,162.3 171.3,176.3 155.1,184.4"/><polygon fill="#9CC3FF" opacity=".55" points="179.4,158.3 195.6,150.2 195.6,164.2 179.4,172.3"/><polygon fill="#9CC3FF" opacity=".55" points="130.8,206.6 147.0,198.5 147.0,212.5 130.8,220.6"/><polygon fill="#9CC3FF" opacity=".55" points="155.1,194.4 171.3,186.3 171.3,200.3 155.1,208.4"/><polygon fill="#9CC3FF" opacity=".55" points="179.4,182.3 195.6,174.2 195.6,188.2 179.4,196.3"/><polygon fill="#9CC3FF" opacity=".55" points="130.8,230.6 147.0,222.5 147.0,236.5 130.8,244.6"/><polygon fill="#9CC3FF" opacity=".55" points="155.1,218.4 171.3,210.3 171.3,224.3 155.1,232.4"/><polygon fill="#9CC3FF" opacity=".55" points="179.4,206.3 195.6,198.2 195.6,212.2 179.4,220.3"/>
-  <polygon fill="#0B1F3A" opacity=".75" points="67.8,207.9 82.2,215.1 82.2,241.1 67.8,233.9"/>
-  <g clip-path="url(#cR)"><rect class="b3d-shine" x="60" y="20" width="40" height="300" fill="url(#gShine)" transform="skewX(-20)"/></g>
-</svg>
-              <span class="spark" style="top: 6px; right: 6px; width: 16px; height: 16px; color: #5CC6FF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z" fill="currentColor"/></svg></span>
-              <span class="spark" style="bottom: 28px; left: 0; width: 12px; height: 12px; animation-delay: 1.1s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z" fill="currentColor"/></svg></span>
+
+        <form id="qf" novalidate>
+          <!-- 1: facility -->
+          <div class="q" data-step="1">
+            <h2 class="q-title" id="q-facility">What type of building?</h2>
+            <div class="opts" data-group="facility" role="group" aria-labelledby="q-facility">
+              <button type="button" class="opt" data-v="Office"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M9 7h1M14 7h1M9 11h1M14 11h1M9 15h1M14 15h1M11 21v-3h2v3"/></svg>Office</button>
+              <button type="button" class="opt" data-v="Medical / Dental"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M12 8v8M8 12h8"/></svg>Medical / Dental</button>
+              <button type="button" class="opt" data-v="Retail"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Retail</button>
+              <button type="button" class="opt" data-v="Property / Multi-tenant"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 10h1M14 10h1M9 14h1M14 14h1M10 21v-3h4v3"/></svg>Property / Multi-tenant</button>
+              <button type="button" class="opt" data-v="Warehouse / Industrial"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l9-5 9 5v12"/><path d="M7 21v-8h10v8M7 17h10"/></svg>Warehouse / Industrial</button>
+              <button type="button" class="opt" data-v="School / Church / Daycare"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M10 4h4"/><path d="M5 21V11l7-5 7 5v10"/><path d="M10 21v-5h4v5"/></svg>School / Church / Daycare</button>
+              <button type="button" class="opt" data-v="Gym / Fitness"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"/></svg>Gym / Fitness</button>
+              <button type="button" class="opt" data-v="Other commercial"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg>Other commercial</button>
+              <button type="button" class="opt opt-res" data-v="Residential home" style="grid-column:1/-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v12h14V9"/><path d="M10 21v-6h4v6"/></svg>Residential home</button>
             </div>
           </div>
-          <form id="qf" class="cf-body" novalidate>
-            <div id="qf-progress">
-              <div class="q-count"><span id="qf-steplabel" aria-live="polite">Step 1 of 7</span><span id="qf-pct">0% done</span></div>
-              <div class="track"><div class="bar" id="qf-bar" style="width: 6%"></div></div>
-              
-            </div>
 
-            <!-- Q1: contact -->
-            <div class="stepin q" data-step="1">
-              <div>
-                <h3 class="q-title" id="q-contact">First, who should Justin reach out to?</h3>
-                <p class="q-hint">Takes 10 seconds. Then 6 quick taps about your space.</p>
-              </div>
-              <div class="q-contact">
+          <!-- residential: not a fit -->
+          <div class="q res" data-step="res" hidden>
+            <div class="res-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></svg></div>
+            <h2 class="q-title">We serve businesses only</h2>
+            <p style="color:var(--muted)">Thanks for thinking of us! CleanWave KC focuses on commercial facilities, so we're not the right fit for home cleaning.</p>
+            <button type="button" class="btn btn-light btn-block" data-reset-res>Choose a different building type</button>
+          </div>
+
+          <!-- 2: frequency -->
+          <div class="q" data-step="2" hidden>
+            <div><h2 class="q-title" id="q-frequency">How often do you need cleaning?</h2><p class="q-hint">Pick what matches how busy your space is.</p></div>
+            <div class="opts opts-wide" data-group="frequency" role="group" aria-labelledby="q-frequency">
+              <button type="button" class="opt" data-v="1x per week"><span>1x per week<small>Light use</small></span></button>
+              <button type="button" class="opt" data-v="2–3x per week"><span>2–3x per week<small>Typical office</small></span></button>
+              <button type="button" class="opt" data-v="5x per week"><span>5x per week<small>Every weekday</small></span></button>
+              <button type="button" class="opt" data-v="Daily"><span>Daily<small>High traffic</small></span></button>
+              <button type="button" class="opt" data-v="One-time / not sure" style="grid-column:1/-1"><span>One-time / not sure<small>Let's talk</small></span></button>
+            </div>
+            <div class="q-nav"><button type="button" class="btn btn-light q-back" data-back>← Back</button><span class="q-tip">Tap one to continue</span></div>
+          </div>
+
+          <!-- 3: size -->
+          <div class="q" data-step="3" hidden>
+            <div><h2 class="q-title" id="q-square_footage">About how big is the space?</h2><p class="q-hint">A rough guess is fine. Justin confirms it at the walkthrough.</p></div>
+            <div class="opts opts-wide" data-group="square_footage" role="group" aria-labelledby="q-square_footage">
+              <button type="button" class="opt" data-v="Under 2,500"><span>Under 2,500<small>sq ft · small office</small></span></button>
+              <button type="button" class="opt" data-v="2,500–5,000"><span>2,500–5,000<small>sq ft</small></span></button>
+              <button type="button" class="opt" data-v="5,000–10,000"><span>5,000–10,000<small>sq ft</small></span></button>
+              <button type="button" class="opt" data-v="10,000–25,000"><span>10,000–25,000<small>sq ft</small></span></button>
+              <button type="button" class="opt" data-v="25,000+"><span>25,000+<small>sq ft · large facility</small></span></button>
+              <button type="button" class="opt" data-v="Not sure"><span>Not sure<small>We'll measure it</small></span></button>
+            </div>
+            <div class="q-nav"><button type="button" class="btn btn-light q-back" data-back>← Back</button><span class="q-tip">Tap one to continue</span></div>
+          </div>
+
+          <!-- 4: switching? -->
+          <div class="q" data-step="4" hidden>
+            <div><h2 class="q-title" id="q-current_cleaner">Are you switching from another cleaning company?</h2><p class="q-hint">No pressure either way. It just helps us plan.</p></div>
+            <div class="opts opts-1" data-group="current_cleaner" role="group" aria-labelledby="q-current_cleaner">
+              <button type="button" class="opt" data-v="Yes, switching"><span>Yes, switching<small>Looking for a better option</small></span></button>
+              <button type="button" class="opt" data-v="No"><span>No<small>First time or in-house</small></span></button>
+            </div>
+            <div class="q-nav"><button type="button" class="btn btn-light q-back" data-back>← Back</button><span class="q-tip">Tap one to continue</span></div>
+          </div>
+
+          <!-- 5: timeline -->
+          <div class="q" data-step="5" hidden>
+            <div><h2 class="q-title" id="q-start_timeline">When would you like cleaning to start?</h2><p class="q-hint">This helps Justin plan your price.</p></div>
+            <div class="opts opts-wide" data-group="start_timeline" role="group" aria-labelledby="q-start_timeline">
+              <button type="button" class="opt" data-v="ASAP"><span>ASAP<small>This week if possible</small></span></button>
+              <button type="button" class="opt" data-v="Within 30 days"><span>Within 30 days<small>Soon, not urgent</small></span></button>
+              <button type="button" class="opt" data-v="1–3 months"><span>1–3 months<small>Planning ahead</small></span></button>
+              <button type="button" class="opt" data-v="Just comparing"><span>Just comparing<small>Getting quotes</small></span></button>
+            </div>
+            <div class="q-nav"><button type="button" class="btn btn-light q-back" data-back>← Back</button><span class="q-tip">Tap one to continue</span></div>
+          </div>
+
+          <!-- 6: ZIP -->
+          <div class="q" data-step="6" hidden>
+            <div><h2 class="q-title" id="q-zip">What's the building's ZIP code?</h2><p class="q-hint">So we can confirm it's inside our Kansas City service area.</p></div>
+            <div class="zip">
+              <label class="sr-only" for="zip">Building ZIP code</label>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
+              <input class="inp" id="zip" name="postal_code" type="text" inputmode="numeric" maxlength="5" placeholder="66061" autocomplete="postal-code">
+            </div>
+            <p class="err" role="alert" hidden></p>
+            <div class="q-nav"><button type="button" class="btn btn-light q-back" data-back>← Back</button><button type="button" class="btn btn-primary" data-zip-next style="flex:1">Next →</button></div>
+          </div>
+
+          <!-- 7: role -->
+          <div class="q" data-step="7" hidden>
+            <div><h2 class="q-title" id="q-role">What's your role?</h2><p class="q-hint">So Justin knows who he's meeting.</p></div>
+            <div class="opts opts-wide" data-group="role" role="group" aria-labelledby="q-role">
+              <button type="button" class="opt" data-v="Business Owner">Business Owner</button>
+              <button type="button" class="opt" data-v="Office Manager">Office Manager</button>
+              <button type="button" class="opt" data-v="Property Manager">Property Manager</button>
+              <button type="button" class="opt" data-v="Facility Manager">Facility Manager</button>
+              <button type="button" class="opt" data-v="Other" style="grid-column:1/-1">Other</button>
+            </div>
+            <div class="q-nav"><button type="button" class="btn btn-light q-back" data-back>← Back</button><span class="q-tip">Tap one to continue</span></div>
+          </div>
+
+          <!-- 8: contact + submit -->
+          <div class="q" data-step="8" hidden>
+            <div><h2 class="q-title" id="q-contact">Where should Justin send your price?</h2><p class="q-hint">Last step. Next you'll pick a time for your free walkthrough.</p></div>
+            <div class="contact">
               <div class="two">
                 <div><label class="lbl" for="fn">First name</label><input class="inp" id="fn" name="first_name" type="text" autocomplete="given-name" required></div>
-                <div><label class="lbl" for="ln">Last name</label><input class="inp" id="ln" name="last_name" type="text" autocomplete="family-name" required></div>
+                <div><label class="lbl" for="co">Company name</label><input class="inp" id="co" name="company_name" type="text" autocomplete="organization" required></div>
               </div>
-              <div><label class="lbl" for="co">Company name</label><input class="inp" id="co" name="company_name" type="text" autocomplete="organization" required></div>
-              <div class="two">
-                <div><label class="lbl" for="em">Work email</label><input class="inp" id="em" name="email" type="email" autocomplete="email" required></div>
-                <div><label class="lbl" for="ph">Mobile phone</label><input class="inp" id="ph" name="phone" type="tel" autocomplete="tel" required></div>
-              </div>
-              <div>
-                <label class="lbl" for="role">Your role</label>
-                <select class="inp" id="role" name="role">
-                  <option>Business Owner</option>
-                  <option>Office Manager</option>
-                  <option>Property Manager</option>
-                  <option>Facility Manager</option>
-                  <option>Other</option>
-                </select>
-              </div>
+              <div><label class="lbl" for="ph">Mobile phone</label><input class="inp" id="ph" name="phone" type="tel" inputmode="tel" autocomplete="tel" required></div>
+              <div><label class="lbl" for="em">Work email</label><input class="inp" id="em" name="email" type="email" inputmode="email" autocomplete="email" required></div>
               <label style="display: flex; gap: 10px; align-items: flex-start; font-size: 12px; line-height: 1.5; color: #5A6B82; cursor: pointer">
                 <input type="checkbox" name="sms_consent" value="yes" style="width: 18px; height: 18px; margin: 2px 0 0; flex: none; accent-color: #1A64D6">
                 <span>By checking this box, you agree to receive text messages from CleanWave KC about your quote and appointment. Message and data rates may apply. Reply STOP to opt out. Message frequency varies. See our <a href="https://cleanwave-kc.vercel.app/privacy-policy">Privacy Policy</a>.</span>
               </label>
-              </div>
-              <p class="err" role="alert" hidden></p>
-              <div class="q-nav">
-                <button type="button" class="btn btn-primary" data-contact-next style="flex: 1">Continue <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
-              </div>
             </div>
-            <!-- Q2 -->
-            <div class="stepin q" data-step="2" hidden>
-              <div>
-                <h3 class="q-title" id="q-facility">What type of facility needs cleaning?</h3>
-                <p class="q-hint">Choose the one that fits best.</p>
-              </div>
-                <div class="tiles" data-group="facility" role="group" aria-labelledby="q-facility">
-                  <button type="button" class="tile" data-v="Office"><span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M9 7h1M14 7h1M9 11h1M14 11h1M9 15h1M14 15h1M11 21v-3h2v3"/></svg></span><span class="tile-t">Office</span><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span></button>
-                  <button type="button" class="tile" data-v="Medical / Dental"><span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M12 8v8M8 12h8"/></svg></span><span class="tile-t">Medical /&#8203; Dental</span><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span></button>
-                  <button type="button" class="tile" data-v="Retail"><span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></span><span class="tile-t">Retail</span><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span></button>
-                  <button type="button" class="tile" data-v="Warehouse / Industrial"><span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l9-5 9 5v12"/><path d="M7 21v-8h10v8M7 17h10"/></svg></span><span class="tile-t">Warehouse /&#8203; Industrial</span><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span></button>
-                  <button type="button" class="tile" data-v="Property / Multi-tenant"><span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 10h1M14 10h1M9 14h1M14 14h1M10 21v-3h4v3"/></svg></span><span class="tile-t">Property /&#8203; Multi-tenant</span><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span></button>
-                  <button type="button" class="tile" data-v="School / Church / Daycare"><span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M10 4h4"/><path d="M5 21V11l7-5 7 5v10"/><path d="M10 21v-5h4v5"/></svg></span><span class="tile-t">School /&#8203; Church /&#8203; Daycare</span><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span></button>
-                  <button type="button" class="tile" data-v="Gym / Fitness"><span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"/></svg></span><span class="tile-t">Gym /&#8203; Fitness</span><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span></button>
-                  <button type="button" class="tile" data-v="Other commercial"><span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><span class="tile-t">Other commercial</span><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span></button>
-                  <button type="button" class="tile tile-res" data-v="Residential home"><span class="tile-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v12h14V9"/><path d="M10 21v-6h4v6"/></svg></span><span class="tile-t">Residential home</span><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span></button>
-                </div>
-              <p class="err" role="alert" hidden></p>
-              <div class="q-nav">
-                <button type="button" class="btn btn-light q-back" data-back aria-label="Back"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>Back</button>
-                <span class="q-tip">Pick one to continue</span>
-              </div>
-            </div>
-            <!-- RESIDENTIAL -->
-            <div class="stepin" data-step="res" hidden style="margin-top: 22px; display: grid; gap: 16px; text-align: center; padding: 12px 0">
-              <div class="pop" style="width: 64px; height: 64px; margin: 0 auto; border-radius: 50%; background: #FFF4E5; color: #B54708; display: flex; align-items: center; justify-content: center">
-                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21H3z"></path><path d="M9 21v-6h6v6"></path></svg>
-              </div>
-              <h2 style="font-size: 24px">We serve businesses only</h2>
-              <p style="margin: 0; color: #4A5B73; line-height: 1.6">Thanks for thinking of us! CleanWave KC focuses on commercial facilities, so we're not the right fit for home cleaning.</p>
-              <button type="button" class="btn btn-light btn-block" data-go="2" data-reset-res>Choose a different facility type</button>
-            </div>
+            <p class="err" role="alert" hidden></p>
+            <div class="q-nav"><button type="button" class="btn btn-light q-back" data-back>← Back</button><button type="submit" class="btn btn-primary" style="flex:1">Get My Price</button></div>
+            <p class="foot-note"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Free · no obligation · your details stay with CleanWave KC</p>
+          </div>
+        </form>
 
-            <!-- Q3 -->
-            <div class="stepin q" data-step="3" hidden>
-              <div>
-                <h3 class="q-title" id="q-frequency">How often do you need cleaning?</h3>
-                <p class="q-hint">Pick what matches how busy your space is.</p>
-              </div>
-                <div class="chips chips-cards q-cards" data-group="frequency" role="group" aria-labelledby="q-frequency">
-                  <button type="button" class="chip chip-card" data-v="1x per week"><span class="radio" aria-hidden="true"></span><span><span class="chip-t">1x per week</span><span class="chip-s">Light use</span></span></button>
-                  <button type="button" class="chip chip-card" data-v="2–3x per week"><span class="radio" aria-hidden="true"></span><span><span class="chip-t">2–3x per week</span><span class="chip-s">Typical office</span></span></button>
-                  <button type="button" class="chip chip-card" data-v="5x per week"><span class="radio" aria-hidden="true"></span><span><span class="chip-t">5x per week</span><span class="chip-s">Every weekday</span></span></button>
-                  <button type="button" class="chip chip-card" data-v="Daily"><span class="radio" aria-hidden="true"></span><span><span class="chip-t">Daily</span><span class="chip-s">High traffic</span></span></button>
-                  <button type="button" class="chip chip-card" data-v="One-time / not sure"><span class="radio" aria-hidden="true"></span><span><span class="chip-t">One-time / not sure</span><span class="chip-s">Let's talk</span></span></button>
-                </div>
-              <p class="err" role="alert" hidden></p>
-              <div class="q-nav">
-                <button type="button" class="btn btn-light q-back" data-back aria-label="Back"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>Back</button>
-                <span class="q-tip">Pick one to continue</span>
-              </div>
-            </div>
-            <!-- Q4 -->
-            <div class="stepin q" data-step="4" hidden>
-              <div>
-                <h3 class="q-title" id="q-square_footage">About how big is the space?</h3>
-                <p class="q-hint">A rough guess is fine. Justin confirms it at the walkthrough.</p>
-              </div>
-                <div class="chips chips-cards q-cards" data-group="square_footage" role="group" aria-labelledby="q-square_footage">
-                  <button type="button" class="chip chip-card" data-v="Under 2,500"><span class="radio" aria-hidden="true"></span><span><span class="chip-t">Under 2,500</span><span class="chip-s">sq ft · small office</span></span></button>
-                  <button type="button" class="chip chip-card" data-v="2,500–5,000"><span class="radio" aria-hidden="true"></span><span><span class="chip-t">2,500–5,000</span><span class="chip-s">sq ft</span></span></button>
-                  <button type="button" class="chip chip-card" data-v="5,000–10,000"><span class="radio" aria-hidden="true"></span><span><span class="chip-t">5,000–10,000</span><span class="chip-s">sq ft</span></span></button>
-                  <button type="button" class="chip chip-card" data-v="10,000–25,000"><span class="radio" aria-hidden="true"></span><span><span class="chip-t">10,000–25,000</span><span class="chip-s">sq ft</span></span></button>
-                  <button type="button" class="chip chip-card" data-v="25,000+"><span class="radio" aria-hidden="true"></span><span><span class="chip-t">25,000+</span><span class="chip-s">sq ft · large facility</span></span></button>
-                  <button type="button" class="chip chip-card" data-v="Not sure"><span class="radio" aria-hidden="true"></span><span><span class="chip-t">Not sure</span><span class="chip-s">We'll measure it</span></span></button>
-                </div>
-              <p class="err" role="alert" hidden></p>
-              <div class="q-nav">
-                <button type="button" class="btn btn-light q-back" data-back aria-label="Back"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>Back</button>
-                <span class="q-tip">Pick one to continue</span>
-              </div>
-            </div>
-            <!-- Q5 -->
-            <div class="stepin q" data-step="5" hidden>
-              <div>
-                <h3 class="q-title" id="q-current_cleaner">Do you have a cleaning company right now?</h3>
-                <p class="q-hint">No pressure either way. It just helps us plan.</p>
-              </div>
-                <div class="chips chips-cards q-cards q-cards-2" data-group="current_cleaner" role="group" aria-labelledby="q-current_cleaner">
-                  <button type="button" class="chip chip-card" data-v="Yes, switching"><span class="radio" aria-hidden="true"></span><span><span class="chip-t">Yes, switching</span><span class="chip-s">Looking for a better option</span></span></button>
-                  <button type="button" class="chip chip-card" data-v="No"><span class="radio" aria-hidden="true"></span><span><span class="chip-t">No</span><span class="chip-s">First time or in-house</span></span></button>
-                </div>
-              <p class="err" role="alert" hidden></p>
-              <div class="q-nav">
-                <button type="button" class="btn btn-light q-back" data-back aria-label="Back"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>Back</button>
-                <span class="q-tip">Pick one to continue</span>
-              </div>
-            </div>
-            <!-- Q6 -->
-            <div class="stepin q" data-step="6" hidden>
-              <div>
-                <h3 class="q-title" id="q-start_timeline">When would you like cleaning to start?</h3>
-                <p class="q-hint">This helps Justin plan your proposal.</p>
-              </div>
-                <div class="chips chips-cards q-cards" data-group="start_timeline" role="group" aria-labelledby="q-start_timeline">
-                  <button type="button" class="chip chip-card" data-v="ASAP"><span class="radio" aria-hidden="true"></span><span><span class="chip-t">ASAP</span><span class="chip-s">This week if possible</span></span></button>
-                  <button type="button" class="chip chip-card" data-v="Within 30 days"><span class="radio" aria-hidden="true"></span><span><span class="chip-t">Within 30 days</span><span class="chip-s">Soon, not urgent</span></span></button>
-                  <button type="button" class="chip chip-card" data-v="1–3 months"><span class="radio" aria-hidden="true"></span><span><span class="chip-t">1–3 months</span><span class="chip-s">Planning ahead</span></span></button>
-                  <button type="button" class="chip chip-card" data-v="Just comparing"><span class="radio" aria-hidden="true"></span><span><span class="chip-t">Just comparing</span><span class="chip-s">Getting quotes</span></span></button>
-                </div>
-              <p class="err" role="alert" hidden></p>
-              <div class="q-nav">
-                <button type="button" class="btn btn-light q-back" data-back aria-label="Back"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>Back</button>
-                <span class="q-tip">Pick one to continue</span>
-              </div>
-            </div>
-            <!-- Q7: ZIP + submit -->
-            <div class="stepin q" data-step="7" hidden>
-              <div>
-                <h3 class="q-title" id="q-zip">What's the facility ZIP code?</h3>
-                <p class="q-hint">Last step. So we can confirm it's inside our Kansas City service area.</p>
-              </div>
-              <div class="q-zip">
-                <label class="sr-only" for="zip">Facility ZIP code</label>
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"></path><circle cx="12" cy="9" r="2.5"></circle></svg>
-                <input class="inp inp-lg" id="zip" name="postal_code" type="text" inputmode="numeric" maxlength="5" placeholder="66061" autocomplete="postal-code">
-              </div>
-              <p class="err" role="alert" hidden></p>
-              <div class="q-nav">
-                <button type="button" class="btn btn-light q-back" data-back aria-label="Back"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>Back</button>
-                <button type="submit" class="btn btn-primary" style="flex: 1">Get My Free Walkthrough</button>
-              </div>
-              <p class="cf-trust"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>No obligation · Your details stay with CleanWave KC</p>
-            </div>
-          </form>
-        </div>
+        <div class="card-trust">
+          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#12A594" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Fully insured</span>
+          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#12A594" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Locally owned</span>
+          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#12A594" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>Price in 24 hours</span>
         </div>
       </div>
     </div>
   </div>
-
-  <div class="waves" aria-hidden="true">
-    <svg class="wave w2" viewBox="0 0 2880 100" preserveAspectRatio="none"><path d="M0 40 C 480 0, 960 80, 1440 40 C 1920 0, 2400 80, 2880 40 V100 H0Z" fill="#5CC6FF" opacity=".35"></path></svg>
-    <svg class="wave" viewBox="0 0 2880 100" preserveAspectRatio="none"><path d="M0 55 C 480 15, 960 95, 1440 55 C 1920 15, 2400 95, 2880 55 V100 H0Z" fill="#F5F8FC"></path></svg>
-  </div>
 </header>
 
-<!-- ================= TRUST STRIP ================= -->
-<section style="margin-top: -40px; position: relative; z-index: 2">
+<main>
+<!-- ================= SWITCHING IS 3 STEPS ================= -->
+<section class="sec">
   <div class="wrap">
-    <div class="trust rv">
-      <div class="trust-item"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></span>Fully insured &amp; bonded</div>
-      <div class="trust-item"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"></circle><path d="M2 21c0-4 3-6 7-6s7 2 7 6"></path><path d="m16 11 2 2 4-4"></path></svg></span>Background-checked staff</div>
-      <div class="trust-item"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span>Locally owned in Kansas City</div>
-      <div class="trust-item"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"></circle><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"></path></svg></span>100% satisfaction guarantee</div>
+    <div class="center rv">
+      <p class="kicker">How it works</p>
+      <h2 class="h2">Switching is 3 steps</h2>
     </div>
+    <div class="steps3">
+      <div class="step rv"><span class="step-n">1</span><h3>Free 30-minute walkthrough</h3><p>Justin walks your building with you and learns your hours and priorities.</p></div>
+      <div class="step rv"><span class="step-n">2</span><h3>Your price in 24 hours</h3><p>A written, fixed monthly price lands in your inbox within 24 hours.</p></div>
+      <div class="step rv"><span class="step-n">3</span><h3>You pick the start date</h3><p>Choose when we start, so there's no gap in service.</p></div>
+    </div>
+    <div class="cta-row"><a class="btn btn-primary" href="#quote" data-cta>Get My Price</a></div>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section class="sec rev-sec" id="reviews">
+  <div class="wrap">
+    <div class="rev-head">
+      <div>
+        <p class="kicker" style="color:var(--aqua)">Google reviews</p>
+        <h2 class="h2" style="color:#fff">What Kansas City businesses say</h2>
+        <div class="rev-score"><b>5.0</b><div><span class="stars" aria-hidden="true">★★★★★</span><small>14 Google reviews</small></div></div>
+      </div>
+      <a class="rev-link" href="https://www.google.com/search?q=CleanWave+KC+reviews" target="_blank" rel="noopener">See all 14 reviews on Google <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </div>
+    <div class="rev-row" tabindex="0" aria-label="Google reviews, scroll sideways for more">
+      <article class="rev"><span class="stars" aria-label="5 stars">★★★★★</span><p>Always goes above and beyond! I fully trust the staff with their ability to make sure our clinic is red carpet ready for our guests. They never miss the details with their cleaning. Highly recommend</p><div class="rev-by"><span class="rev-av">B</span><span>Brandy Norris<small>Clinic</small></span></div></article>
+      <article class="rev"><span class="stars" aria-label="5 stars">★★★★★</span><p>CleanWave took great care of my business. Their team was really able to paint the picture of how they would service my business and have followed through greatly every time.</p><div class="rev-by"><span class="rev-av">J</span><span>Josh R<small>Business owner</small></span></div></article>
+      <article class="rev"><span class="stars" aria-label="5 stars">★★★★★</span><p>I’ve been extremely impressed with the attention to detail that Cleanwave KC provides. They’ve done an outstanding job with our new clubhouse. It’s a great space for hosting clients, and it’s always in top-notch condition. …</p><div class="rev-by"><span class="rev-av">T</span><span>Tyler Hatcher<small>Clubhouse</small></span></div></article>
+      <article class="rev"><span class="stars" aria-label="5 stars">★★★★★</span><p>I’ve used these guys for post construction work cleans time and time again. They aren’t afraid to do what it takes to get the job done right. Very pleased with their work time and time again. Thanks guys!</p><div class="rev-by"><span class="rev-av">M</span><span>Mike Arend<small>Post-construction cleaning</small></span></div></article>
+      <article class="rev"><span class="stars" aria-label="5 stars">★★★★★</span><p>Cleanwave is by far the BEST cleaning company I have worked with!! Pricing was super fair, the crew was amazingly professional, respectful and thorough! The owner Justin is very well spoken and understanding gentleman …</p><div class="rev-by"><span class="rev-av">E</span><span>Erhan Guven<small>Google review</small></span></div></article>
+      <article class="rev"><span class="stars" aria-label="5 stars">★★★★★</span><p>If you’re looking for a professional and reliable cleaning service, that prioritizes customer service and satisfaction, then I can’t recommend CleanWave KC enough! They are amazing to work with, and do fantastic work!</p><div class="rev-by"><span class="rev-av">D</span><span>Dustin Bray<small>Google review</small></span></div></article>
+      <article class="rev"><span class="stars" aria-label="5 stars">★★★★★</span><p>Excellent company to work with, positive attitude, great work ethic, any questions needing help with, always answers and gives constructive feedback. Would highly recommend for cleanings and for working!</p><div class="rev-by"><span class="rev-av">L</span><span>Latyce Taylor<small>Google review</small></span></div></article>
+      <article class="rev"><span class="stars" aria-label="5 stars">★★★★★</span><p>I had the pleasure of working with Justin and his team at Cleanwave KC! He and his team are top notch to work with and I would recommend them to anyone!</p><div class="rev-by"><span class="rev-av">K</span><span>Keefer Tully<small>Google review</small></span></div></article>
+      <article class="rev"><span class="stars" aria-label="5 stars">★★★★★</span><p>Justin if I could give you more than 5 stars, I would. You guys rock. Dedicated hardworking team like I’ve never seen before</p><div class="rev-by"><span class="rev-av">L</span><span>Leary Ellis<small>Google review</small></span></div></article>
+      <article class="rev"><span class="stars" aria-label="5 stars">★★★★★</span><p>Justin and his team are very friendly, and very professional. You wouldn’t regret it!!! Keep up the good work. Highly recommend!</p><div class="rev-by"><span class="rev-av">B</span><span>Blanca Mendez<small>Google review</small></span></div></article>
+      <article class="rev"><span class="stars" aria-label="5 stars">★★★★★</span><p>CleanWave a 5+ service company! 100% recommend them!</p><div class="rev-by"><span class="rev-av">I</span><span>Ion Mazzi<small>Google review</small></span></div></article>
+      <article class="rev"><span class="stars" aria-label="5 stars">★★★★★</span><p>Very professional and efficient with their services. 10/10!</p><div class="rev-by"><span class="rev-av">T</span><span>Tanner Cox<small>Google review</small></span></div></article>
+      <article class="rev"><span class="stars" aria-label="5 stars">★★★★★</span><p>Very friendly, professional, quick to reply, and very hard workers.</p><div class="rev-by"><span class="rev-av">J</span><span>Jasline Carrillo<small>Google review</small></span></div></article>
+    </div>
+    <p class="rev-hint">Swipe for more reviews →</p>
+    <div class="cta-row"><a class="btn btn-primary" href="#quote" data-cta>Get My Price</a></div>
   </div>
 </section>
 
 <!-- ================= PROBLEM / FIX ================= -->
 <section class="sec">
   <div class="wrap">
-    <div class="rv" style="max-width: 760px">
-      <span class="eyebrow">Tired of chasing your cleaning company?</span>
+    <div class="center rv">
+      <p class="kicker">Tired of chasing your cleaners?</p>
       <h2 class="h2">You shouldn't have to check whether the cleaners came last night.</h2>
     </div>
-    <div class="grid2" style="margin-top: 48px">
-      <div class="card rv" style="background: #FFF8F5; border-color: #F6DCCF">
-        <h3 style="font-size: 20px; margin-bottom: 22px; color: #9A3412">What usually goes wrong</h3>
-        <p class="li"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M18 6 6 18M6 6l12 12"></path></svg>Missed or skipped cleanings</p>
-        <p class="li"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M18 6 6 18M6 6l12 12"></path></svg>Nobody calls you back</p>
-        <p class="li"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M18 6 6 18M6 6l12 12"></path></svg>Quality slips after the first month</p>
-        <p class="li" style="margin: 0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="flex: none"><path d="M18 6 6 18M6 6l12 12"></path></svg>A different crew every week</p>
+    <div class="pf">
+      <div class="pf-col pf-bad rv">
+        <h3>What usually goes wrong</h3>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C2261A" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Missed or skipped cleanings</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C2261A" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Nobody calls you back</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C2261A" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>Quality slips after the first month</li>
+        </ul>
       </div>
-      <div class="card rv" style="background: #F0FBF9; border-color: #C7EEE8">
-        <h3 style="font-size: 20px; margin-bottom: 22px; color: #0F766E">How CleanWave fixes it</h3>
-        <p class="li"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M20 6 9 17l-5-5"></path></svg>One point of contact: Justin, the owner</p>
-        <p class="li"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M20 6 9 17l-5-5"></path></svg>Checklist-based cleaning every visit</p>
-        <p class="li"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M20 6 9 17l-5-5"></path></svg>Regular quality inspections</p>
-        <p class="li" style="margin: 0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M20 6 9 17l-5-5"></path></svg>Issues answered within one business day</p>
+      <div class="pf-col pf-good rv">
+        <h3>How CleanWave fixes it</h3>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#12A594" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>One point of contact: Justin, the owner</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#12A594" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Checklist-based cleaning every visit</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#12A594" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Issues answered within one business day</li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ================= PROMISES ================= -->
-<section style="padding: 0 0 24px">
+<!-- ================= WHO WE SERVE ================= -->
+<section class="sec" style="padding-top:0">
   <div class="wrap">
-    <div class="grid4">
-      <div class="promise rv"><div class="promise-big">30 min</div><p style="margin: 12px 0 0; color: #C6D3E6; line-height: 1.5">Free on-site walkthrough, no obligation</p></div>
-      <div class="promise rv"><div class="promise-big">48 hrs</div><p style="margin: 12px 0 0; color: #C6D3E6; line-height: 1.5">Written plan and fixed monthly price</p></div>
-      <div class="promise rv"><div class="promise-big">1 day</div><p style="margin: 12px 0 0; color: #C6D3E6; line-height: 1.5">Response time on any issue you report</p></div>
-      <div class="promise rv"><div class="promise-big">1 contact</div><p style="margin: 12px 0 0; color: #C6D3E6; line-height: 1.5">Text or call the owner directly</p></div>
+    <div class="center rv">
+      <p class="kicker">Who we clean for</p>
+      <h2 class="h2">Recurring cleaning for commercial spaces</h2>
     </div>
-  </div>
-</section>
-
-<!-- ================= HOW IT WORKS ================= -->
-<section class="sec">
-  <div class="wrap">
-    <div class="rv" style="text-align: center; max-width: 680px; margin: 0 auto">
-      <span class="eyebrow">How it works</span>
-      <h2 class="h2">From first hello to spotless, in three steps</h2>
+    <div class="who rv">
+      <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M9 7h1M14 7h1M9 11h1M14 11h1M11 21v-3h2v3"/></svg>Offices</div>
+      <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M12 8v8M8 12h8"/></svg>Medical &amp; dental</div>
+      <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M10 21v-3h4v3"/></svg>Property management</div>
+      <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Retail</div>
+      <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l9-5 9 5v12"/><path d="M7 21v-8h10v8"/></svg>Warehouse &amp; industrial</div>
+      <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M10 4h4"/><path d="M5 21V11l7-5 7 5v10"/><path d="M10 21v-5h4v5"/></svg>Schools, churches &amp; daycares</div>
     </div>
-    <div class="grid3" style="margin-top: 56px">
-      <div class="rv" style="position: relative">
-        <div class="connector" aria-hidden="true"></div>
-        <div class="num" style="position: relative">1</div>
-        <h3 style="font-size: 21px; margin: 22px 0 10px">Book a walkthrough</h3>
-        <p style="margin: 0; color: #4A5B73; line-height: 1.6">Answer a few quick questions and pick a time that works for you. It takes less than a minute.</p>
-      </div>
-      <div class="rv" style="position: relative">
-        <div class="connector" aria-hidden="true"></div>
-        <div class="num" style="position: relative">2</div>
-        <h3 style="font-size: 21px; margin: 22px 0 10px">We tour your space</h3>
-        <p style="margin: 0; color: #4A5B73; line-height: 1.6">Justin walks your facility with you, learns your schedule and priorities, and answers your questions.</p>
-      </div>
-      <div class="rv">
-        <div class="num">3</div>
-        <h3 style="font-size: 21px; margin: 22px 0 10px">Get your custom quote</h3>
-        <p style="margin: 0; color: #4A5B73; line-height: 1.6">A written cleaning plan and a fixed monthly price lands in your inbox within 48 hours.</p>
-      </div>
-    </div>
-    <div class="rv" style="text-align: center; margin-top: 52px">
-      <a class="btn btn-primary" href="#quote">Book My Free Walkthrough</a>
-    </div>
-  </div>
-</section>
-
-<!-- ================= INDUSTRIES ================= -->
-<section class="glass-sec">
-  <div class="gblobs" aria-hidden="true">
-    <span class="gblob" style="--x:8%;--y:18%;--s:520px;--c:#1A64D6;--t:22s"></span>
-    <span class="gblob" style="--x:72%;--y:8%;--s:460px;--c:#2BC4B0;--t:26s"></span>
-    <span class="gblob" style="--x:55%;--y:70%;--s:560px;--c:#5B3FD1;--t:30s"></span>
-    <span class="gblob" style="--x:-6%;--y:78%;--s:380px;--c:#5CC6FF;--t:24s"></span>
-  </div>
-  <div class="ggrid-lines" aria-hidden="true"></div>
-  <div class="wrap" style="position: relative">
-    <div class="rv" style="max-width: 760px">
-      <span class="eyebrow" style="color: #5CC6FF">Who we clean for</span>
-      <h2 class="h2" style="color: #fff">Recurring cleaning plans for the way your facility works</h2>
-      <p class="lead" style="color: #C6D3E6">Six kinds of spaces, one standard: a checklist built from your walkthrough and the same quality every visit.</p>
-    </div>
-    <div class="ggrid">
-      <article class="gcard" style="--c1:#4C8DF0;--c2:#1A4FB0;--d:0.00s">
-        <div class="gcard-in">
-          <span class="gicon"><span class="gicon-face"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"></rect><path d="M9 7h1M14 7h1M9 11h1M14 11h1M10 21v-4h4v4"></path></svg></span><span class="gicon-shine"></span></span>
-          <h3 class="gtitle">Offices</h3>
-          <p class="gtext">Clean workspaces your team and clients notice.</p>
-          <span class="gnum" aria-hidden="true">01</span>
-        </div>
-        <span class="gsheen" aria-hidden="true"></span>
-      </article>
-      <article class="gcard" style="--c1:#2BC4B0;--c2:#0F766E;--d:0.09s">
-        <div class="gcard-in">
-          <span class="gicon"><span class="gicon-face"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path><rect x="3" y="3" width="18" height="18" rx="4"></rect></svg></span><span class="gicon-shine"></span></span>
-          <h3 class="gtitle">Medical &amp; Dental</h3>
-          <p class="gtext">Disinfection of exam rooms, waiting areas and high-touch surfaces.</p>
-          <span class="gnum" aria-hidden="true">02</span>
-        </div>
-        <span class="gsheen" aria-hidden="true"></span>
-      </article>
-      <article class="gcard" style="--c1:#8B6CFF;--c2:#5B3FD1;--d:0.18s">
-        <div class="gcard-in">
-          <span class="gicon"><span class="gicon-face"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13"></path><path d="M9 21v-6h6v6"></path></svg></span><span class="gicon-shine"></span></span>
-          <h3 class="gtitle">Property Management</h3>
-          <p class="gtext">Common areas, lobbies and multi-tenant buildings.</p>
-          <span class="gnum" aria-hidden="true">03</span>
-        </div>
-        <span class="gsheen" aria-hidden="true"></span>
-      </article>
-      <article class="gcard" style="--c1:#FF9A62;--c2:#D9542B;--d:0.27s">
-        <div class="gcard-in">
-          <span class="gicon"><span class="gicon-face"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16l-1 12H5z"></path><path d="M8 9V7a4 4 0 0 1 8 0v2"></path></svg></span><span class="gicon-shine"></span></span>
-          <h3 class="gtitle">Retail Spaces</h3>
-          <p class="gtext">Spotless storefronts, fitting rooms and restrooms.</p>
-          <span class="gnum" aria-hidden="true">04</span>
-        </div>
-        <span class="gsheen" aria-hidden="true"></span>
-      </article>
-      <article class="gcard" style="--c1:#5CC6FF;--c2:#1A64D6;--d:0.36s">
-        <div class="gcard-in">
-          <span class="gicon"><span class="gicon-face"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 21V9l10-6 10 6v12"></path><path d="M6 21v-8h12v8M6 17h12"></path></svg></span><span class="gicon-shine"></span></span>
-          <h3 class="gtitle">Warehouses &amp; Industrial</h3>
-          <p class="gtext">Break rooms, offices, restrooms and floor care.</p>
-          <span class="gnum" aria-hidden="true">05</span>
-        </div>
-        <span class="gsheen" aria-hidden="true"></span>
-      </article>
-      <article class="gcard" style="--c1:#F5B94A;--c2:#C27A00;--d:0.45s">
-        <div class="gcard-in">
-          <span class="gicon"><span class="gicon-face"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M10 4h4"></path><path d="M5 21V10l7-4 7 4v11"></path><path d="M10 21v-5h4v5"></path></svg></span><span class="gicon-shine"></span></span>
-          <h3 class="gtitle">Schools, Churches &amp; Daycares</h3>
-          <p class="gtext">Safe, healthy spaces for kids and communities.</p>
-          <span class="gnum" aria-hidden="true">06</span>
-        </div>
-        <span class="gsheen" aria-hidden="true"></span>
-      </article>
-    </div>
-    <div class="rv" style="text-align: center; margin-top: 52px">
-      <a class="btn btn-primary" href="#quote">Book my free walkthrough</a>
-    </div>
-  </div>
-</section>
-
-<!-- ================= OWNER ================= -->
-<section class="sec">
-  <div class="wrap">
-    <div style="display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
-      <div class="rv" style="flex: 1 1 360px; min-width: 0; max-width: 460px">
-        <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 28px; background: #0B1F3A; overflow: hidden; display: flex; align-items: center; justify-content: center">
-          <div class="bubble" style="width: 220px; height: 220px; left: -60px; top: -40px" aria-hidden="true"></div>
-          <div class="bubble" style="width: 140px; height: 140px; right: -30px; bottom: 40px; animation-delay: 2s" aria-hidden="true"></div>
-          <div style="text-align: center; color: #C6D3E6">
-            <img class="pop" src="img/justin.jpg" alt="Justin Andrade, owner of CleanWave KC" style="width: 240px; height: 240px; margin: 0 auto 70px; border-radius: 50%; object-fit: cover; display: block; border: 6px solid #5CC6FF; box-shadow: 0 30px 60px -20px rgba(0,0,0,.6)">
-          </div>
-          <div style="position: absolute; left: 20px; bottom: 20px; background: #fff; color: #0B1F3A; border-radius: 14px; padding: 12px 16px; font-size: 14px; line-height: 1.4; box-shadow: 0 16px 30px -16px rgba(0,0,0,.5)"><strong>Justin Andrade</strong><br>Owner, CleanWave KC</div>
-        </div>
-      </div>
-      <div class="rv" style="flex: 1 1 440px; min-width: 0">
-        <span class="eyebrow">Locally owned &amp; operated</span>
-        <h2 class="h2">The owner walks your floor, not a salesperson</h2>
-        <p class="lead">CleanWave KC isn't a faceless franchise. When you book a walkthrough, you meet Justin Andrade, the person who will actually be responsible for your building. He listens first, quotes honestly, and stays reachable long after the first clean.</p>
-        <div style="display: grid; gap: 14px; margin-top: 28px">
-          <p class="li" style="margin: 0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A64D6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M20 6 9 17l-5-5"></path></svg>One point of contact, from quote to clean</p>
-          <p class="li" style="margin: 0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A64D6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M20 6 9 17l-5-5"></path></svg>Scheduling that respects your team's hours</p>
-          <p class="li" style="margin: 0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A64D6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M20 6 9 17l-5-5"></path></svg>Honest pricing: the walkthrough quote is the price</p>
-        </div>
-        <a class="btn btn-primary" href="#quote" style="margin-top: 32px">Meet Justin at your walkthrough</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= GOOGLE REVIEWS ================= -->
-<section class="rev-sec" id="reviews">
-  <div class="bubble" style="width: 220px; height: 220px; left: -70px; top: 60px" aria-hidden="true"></div>
-  <div class="bubble" style="width: 120px; height: 120px; right: 8%; bottom: 80px; animation-delay: 2s" aria-hidden="true"></div>
-  <div class="wrap" style="position: relative">
-    <div class="rev-head">
-      <div class="rv" style="flex: 1 1 420px; min-width: 0">
-        <span class="eyebrow" style="color: #5CC6FF">Google reviews</span>
-        <h2 class="h2" style="color: #fff">Kansas City businesses love working with Justin's team</h2>
-        <p class="lead" style="color: #C6D3E6">Every review on our Google profile is five stars. Here's what clients say, in their own words.</p>
-        <a class="btn btn-ghost" href="https://www.google.com/search?q=CleanWave+KC+reviews" target="_blank" rel="noopener" style="margin-top: 26px">See all 14 reviews on Google
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-      </div>
-      <div class="coin-stage rv" aria-label="Rated 5.0 out of 5 from 14 Google reviews" role="img">
-        <div class="coin">
-          <div class="coin-face coin-front">
-            <span class="coin-score">5.0</span>
-            <span class="coin-stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></span>
-            <span class="coin-lbl">Google rating</span>
-          </div>
-          <div class="coin-face coin-back">
-            <span class="coin-score">14</span>
-            <span class="coin-stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></span>
-            <span class="coin-lbl">five-star reviews</span>
-          </div>
-          <div class="coin-edge"></div>
-        </div>
-        <div class="coin-shadow"></div>
-      </div>
-    </div>
-
-    <div class="ring-wrap rv">
-      <div class="ring-stage" id="ring-stage">
-        <div class="ring" id="ring" aria-live="polite">
-        <article class="rcard" style="--i:0">
-          <div class="rcard-top">
-            <span class="ravatar" style="background:#1A64D6">J</span>
-            <div><p class="rname">Josh R</p><p class="rwhen">7 months ago</p></div>
-            <span class="g-chip">Google</span>
-          </div>
-          <div class="rstars" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div>
-          <p class="rtext">CleanWave took great care of my business. Their team was really able to paint the picture of how they would service my business and have followed through greatly every time.</p>
-        </article>
-        <article class="rcard" style="--i:1">
-          <div class="rcard-top">
-            <span class="ravatar" style="background:#12A594">B</span>
-            <div><p class="rname">Brandy Norris</p><p class="rwhen">a year ago</p></div>
-            <span class="g-chip">Google</span>
-          </div>
-          <div class="rstars" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div>
-          <p class="rtext">Always goes above and beyond! I fully trust the staff with their ability to make sure our clinic is red carpet ready for our guests. They never miss the details with their cleaning. Highly recommend</p>
-        </article>
-        <article class="rcard" style="--i:2">
-          <div class="rcard-top">
-            <span class="ravatar" style="background:#7C4DDB">M</span>
-            <div><p class="rname">Mike Arend</p><p class="rwhen">5 months ago</p></div>
-            <span class="g-chip">Google</span>
-          </div>
-          <div class="rstars" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div>
-          <p class="rtext">I’ve used these guys for post construction work cleans time and time again. They aren’t afraid to do what it takes to get the job done right. Very pleased with their work time and time again. Thanks guys!</p>
-        </article>
-        <article class="rcard" style="--i:3">
-          <div class="rcard-top">
-            <span class="ravatar" style="background:#E2683C">T</span>
-            <div><p class="rname">Tyler Hatcher</p><p class="rwhen">a year ago</p></div>
-            <span class="g-chip">Google</span>
-          </div>
-          <div class="rstars" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div>
-          <p class="rtext">I’ve been extremely impressed with the attention to detail that Cleanwave KC provides. They’ve done an outstanding job with our new clubhouse. It’s a great space for hosting clients, and it’s always in top-notch condition. …</p>
-        </article>
-        <article class="rcard" style="--i:4">
-          <div class="rcard-top">
-            <span class="ravatar" style="background:#0F766E">E</span>
-            <div><p class="rname">Erhan Guven</p><p class="rwhen">a year ago</p></div>
-            <span class="g-chip">Google</span>
-          </div>
-          <div class="rstars" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div>
-          <p class="rtext">Cleanwave is by far the BEST cleaning company I have worked with!! Pricing was super fair, the crew was amazingly professional, respectful and thorough! The owner Justin is very well spoken and understanding gentleman …</p>
-        </article>
-        <article class="rcard" style="--i:5">
-          <div class="rcard-top">
-            <span class="ravatar" style="background:#C2410C">D</span>
-            <div><p class="rname">Dustin Bray</p><p class="rwhen">a year ago</p></div>
-            <span class="g-chip">Google</span>
-          </div>
-          <div class="rstars" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div>
-          <p class="rtext">If you’re looking for a professional and reliable cleaning service, that prioritizes customer service and satisfaction, then I can’t recommend CleanWave KC enough! They are amazing to work with, and do fantastic work!</p>
-        </article>
-        <article class="rcard" style="--i:6">
-          <div class="rcard-top">
-            <span class="ravatar" style="background:#2F6FE0">L</span>
-            <div><p class="rname">Latyce Taylor</p><p class="rwhen">4 months ago</p></div>
-            <span class="g-chip">Google</span>
-          </div>
-          <div class="rstars" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div>
-          <p class="rtext">Excellent company to work with, positive attitude, great work ethic, any questions needing help with, always answers and gives constructive feedback. Would highly recommend for cleanings and for working!</p>
-        </article>
-        <article class="rcard" style="--i:7">
-          <div class="rcard-top">
-            <span class="ravatar" style="background:#B42318">K</span>
-            <div><p class="rname">Keefer Tully</p><p class="rwhen">a year ago</p></div>
-            <span class="g-chip">Google</span>
-          </div>
-          <div class="rstars" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div>
-          <p class="rtext">I had the pleasure of working with Justin and his team at Cleanwave KC! He and his team are top notch to work with and I would recommend them to anyone!</p>
-        </article>
-        </div>
-      </div>
-      <div class="ring-ctrl">
-        <button type="button" class="ring-btn" id="ring-prev" aria-label="Previous review"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
-        <div class="ring-dots" id="ring-dots"></div>
-        <button type="button" class="ring-btn" id="ring-next" aria-label="Next review"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
-      </div>
-    </div>
-  </div>
-
-  <div class="marquee mq-rev rv" style="margin-top: 56px">
-    <div class="mtrack mq-track"><figure class="mq-card"><div class="rstars" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div><blockquote>Justin if I could give you more than 5 stars, I would. You guys rock. Dedicated hardworking team like I’ve never seen before</blockquote><figcaption><span class="ravatar sm" style="background:#0B7A5C">L</span>Leary Ellis</figcaption></figure><figure class="mq-card"><div class="rstars" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div><blockquote>CleanWave a 5+ service company! 100% recommend them!</blockquote><figcaption><span class="ravatar sm" style="background:#5B3FD1">I</span>Ion Mazzi</figcaption></figure><figure class="mq-card"><div class="rstars" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div><blockquote>Very professional and efficient with their services. 10/10!</blockquote><figcaption><span class="ravatar sm" style="background:#B54708">T</span>Tanner Cox</figcaption></figure><figure class="mq-card"><div class="rstars" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div><blockquote>Justin and his team are very friendly, and very professional. You wouldn’t regret it!!! Keep up the good work. Highly recommend!</blockquote><figcaption><span class="ravatar sm" style="background:#1D4ED8">B</span>Blanca Mendez</figcaption></figure><figure class="mq-card"><div class="rstars" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div><blockquote>Very friendly, professional, quick to reply, and very hard workers.</blockquote><figcaption><span class="ravatar sm" style="background:#047857">J</span>Jasline Carrillo</figcaption></figure><figure class="mq-card" aria-hidden="true"><div class="rstars" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div><blockquote>Justin if I could give you more than 5 stars, I would. You guys rock. Dedicated hardworking team like I’ve never seen before</blockquote><figcaption><span class="ravatar sm" style="background:#0B7A5C">L</span>Leary Ellis</figcaption></figure><figure class="mq-card" aria-hidden="true"><div class="rstars" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div><blockquote>CleanWave a 5+ service company! 100% recommend them!</blockquote><figcaption><span class="ravatar sm" style="background:#5B3FD1">I</span>Ion Mazzi</figcaption></figure><figure class="mq-card" aria-hidden="true"><div class="rstars" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div><blockquote>Very professional and efficient with their services. 10/10!</blockquote><figcaption><span class="ravatar sm" style="background:#B54708">T</span>Tanner Cox</figcaption></figure><figure class="mq-card" aria-hidden="true"><div class="rstars" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div><blockquote>Justin and his team are very friendly, and very professional. You wouldn’t regret it!!! Keep up the good work. Highly recommend!</blockquote><figcaption><span class="ravatar sm" style="background:#1D4ED8">B</span>Blanca Mendez</figcaption></figure><figure class="mq-card" aria-hidden="true"><div class="rstars" role="img" aria-label="5 out of 5 stars"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#F5B301" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg></div><blockquote>Very friendly, professional, quick to reply, and very hard workers.</blockquote><figcaption><span class="ravatar sm" style="background:#047857">J</span>Jasline Carrillo</figcaption></figure></div>
   </div>
 </section>
 
 <!-- ================= SERVICE AREA ================= -->
-<section class="sec" style="padding-bottom: 72px">
+<section class="sec" style="padding-top:0">
   <div class="wrap">
-    <div class="rv" style="text-align: center; max-width: 720px; margin: 0 auto">
-      <span class="eyebrow">Service area</span>
-      <h2 class="h2">Proudly serving the Kansas City metro</h2>
-      <p class="lead">Johnson, Wyandotte, Jackson, Clay, Platte and Cass counties. Not sure if we cover you? Just ask.</p>
+    <div class="rv">
+      <p class="kicker">Service area</p>
+      <h2 class="h2">Serving the Kansas City metro</h2>
+      <p class="lead">Johnson, Wyandotte, Jackson, Clay, Platte and Cass counties. Not sure if we cover you? Enter your ZIP in the form.</p>
     </div>
-  </div>
-  <div class="marquee rv" style="margin-top: 40px">
-    <div class="mtrack">
-      <span class="pill">Kansas City, MO</span><span class="pill">Kansas City, KS</span><span class="pill">Overland Park</span><span class="pill">Olathe</span><span class="pill">Lenexa</span><span class="pill">Shawnee</span><span class="pill">Leawood</span><span class="pill">Lee's Summit</span><span class="pill">Independence</span><span class="pill">Blue Springs</span><span class="pill">North Kansas City</span><span class="pill">Liberty</span><span class="pill">Raytown</span><span class="pill">Gladstone</span>
-      <span class="pill" aria-hidden="true">Kansas City, MO</span><span class="pill" aria-hidden="true">Kansas City, KS</span><span class="pill" aria-hidden="true">Overland Park</span><span class="pill" aria-hidden="true">Olathe</span><span class="pill" aria-hidden="true">Lenexa</span><span class="pill" aria-hidden="true">Shawnee</span><span class="pill" aria-hidden="true">Leawood</span><span class="pill" aria-hidden="true">Lee's Summit</span><span class="pill" aria-hidden="true">Independence</span><span class="pill" aria-hidden="true">Blue Springs</span><span class="pill" aria-hidden="true">North Kansas City</span><span class="pill" aria-hidden="true">Liberty</span><span class="pill" aria-hidden="true">Raytown</span><span class="pill" aria-hidden="true">Gladstone</span>
-    </div>
+    <div class="cities rv"><span>Kansas City, MO</span><span>Kansas City, KS</span><span>Overland Park</span><span>Olathe</span><span>Lenexa</span><span>Shawnee</span><span>Leawood</span><span>Lee's Summit</span><span>Independence</span><span>Blue Springs</span><span>North Kansas City</span><span>Liberty</span><span>Raytown</span><span>Gladstone</span></div>
   </div>
 </section>
 
 <!-- ================= FAQ ================= -->
-<section class="sec" style="background: #fff">
-  <div class="wrap" style="max-width: 860px">
-    <div class="rv" style="text-align: center">
-      <span class="eyebrow">Questions</span>
-      <h2 class="h2">Before you book</h2>
+<section class="sec" id="faq" style="background:#fff">
+  <div class="wrap">
+    <div class="center rv">
+      <p class="kicker">Questions</p>
+      <h2 class="h2">Before you get your price</h2>
     </div>
-    <div class="rv" id="faq" style="margin-top: 40px; border-top: 1px solid #E1E8F2">
-      <div style="border-bottom: 1px solid #E1E8F2">
-        <button type="button" class="faq-q" aria-expanded="true">Is the walkthrough really free?<span class="faq-ic open" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></button>
-        <p class="faq-a">Yes. It takes about 30 minutes, there is no obligation, and you get a written proposal with a fixed monthly price within 48 hours.</p>
-      </div>
-      <div style="border-bottom: 1px solid #E1E8F2">
-        <button type="button" class="faq-q" aria-expanded="false">Who comes to the walkthrough?<span class="faq-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></button>
-        <p class="faq-a" hidden>Justin Andrade, the owner. He is the person responsible for your building from quote to clean, and the person you text or call afterwards.</p>
-      </div>
-      <div style="border-bottom: 1px solid #E1E8F2">
-        <button type="button" class="faq-q" aria-expanded="false">Can you clean outside business hours?<span class="faq-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></button>
-        <p class="faq-a" hidden>Yes. Every plan is built around your hours, so cleaning can happen after hours, during the day or on weekends.</p>
-      </div>
-      <div style="border-bottom: 1px solid #E1E8F2">
-        <button type="button" class="faq-q" aria-expanded="false">Are you insured?<span class="faq-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></button>
-        <p class="faq-a" hidden>CleanWave KC is fully insured and bonded, and every cleaning team member is background-checked.</p>
-      </div>
-      <div style="border-bottom: 1px solid #E1E8F2">
-        <button type="button" class="faq-q" aria-expanded="false">What if something gets missed?<span class="faq-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></button>
-        <p class="faq-a" hidden>Tell Justin directly. Issues are answered within one business day and fixed on the next visit or sooner.</p>
-      </div>
-      <div style="border-bottom: 1px solid #E1E8F2">
-        <button type="button" class="faq-q" aria-expanded="false">Do you clean homes?<span class="faq-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span></button>
-        <p class="faq-a" hidden>No. CleanWave KC serves commercial facilities only: offices, medical and dental, retail, property, industrial, schools, churches and daycares.</p>
-      </div>
+    <div class="faq">
+      <details><summary>Is the walkthrough really free?</summary><p>Yes. It takes about 30 minutes, there's no obligation, and you get a written, fixed monthly price within 24 hours.</p></details>
+      <details><summary>Who comes to the walkthrough?</summary><p>Justin Andrade, the owner. He's responsible for your building from quote to clean, and he's the person you text or call afterwards.</p></details>
+      <details><summary>Can you clean outside business hours?</summary><p>Yes. Every plan is built around your hours: after hours, during the day or on weekends.</p></details>
+      <details><summary>Are you insured?</summary><p>Yes. CleanWave KC is fully insured.</p></details>
+      <details><summary>What if something gets missed?</summary><p>Tell Justin directly. Issues are answered within one business day and fixed on the next visit or sooner.</p></details>
+      <details><summary>Do you clean homes?</summary><p>No. CleanWave KC serves commercial facilities only: offices, medical and dental, retail, property, industrial, schools, churches and daycares.</p></details>
     </div>
   </div>
 </section>
 
 <!-- ================= FINAL CTA ================= -->
-<section style="position: relative; background: #0B1F3A; color: #fff; padding: 140px 0 110px; overflow: hidden">
-  <div class="waves" style="top: -1px; bottom: auto; transform: scaleY(-1)" aria-hidden="true">
-    <svg class="wave" viewBox="0 0 2880 100" preserveAspectRatio="none"><path d="M0 55 C 480 15, 960 95, 1440 55 C 1920 15, 2400 95, 2880 55 V100 H0Z" fill="#fff"></path></svg>
-  </div>
-  <div class="bubble" style="width: 200px; height: 200px; left: 4%; bottom: -60px" aria-hidden="true"></div>
-  <div class="bubble" style="width: 90px; height: 90px; right: 12%; top: 130px; animation-delay: 1.5s; animation-duration: 7s" aria-hidden="true"></div>
-  <div class="wrap rv" style="position: relative; text-align: center; max-width: 760px">
-    <h2 class="h2" style="color: #fff">Ready for a space that shines?</h2>
-    <p style="font-size: 19px; line-height: 1.6; color: #C6D3E6; margin: 18px 0 0">Book a free 30-minute walkthrough. We'll tour your space, learn what you need, and send you a custom quote. No obligation.</p>
-    <div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 36px">
-      <a class="btn btn-primary" href="#quote">Book My Free Walkthrough</a>
-      <a class="btn btn-ghost" href="tel:+18160000000">Call (816) 000-0000</a>
-    </div>
+<section class="final">
+  <div class="wrap">
+    <h2 class="h2" style="color:#fff">Get your exact monthly price</h2>
+    <p class="lead">Free 30-minute walkthrough, then your written price within 24 hours. No obligation.</p>
+    <div class="cta-row"><a class="btn btn-primary" href="#quote" data-cta>Get My Price</a></div>
   </div>
 </section>
+</main>
 
-<footer style="background: #071629; color: #93A4BC; padding: 36px 0; font-size: 14px">
-  <div class="wrap" style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
+<footer>
+  <div class="wrap">
     <span>© 2026 CleanWave KC · Olathe, Kansas · hello@cleanwavekc.com</span>
-    <span><a href="https://cleanwave-kc.vercel.app/privacy-policy" style="color: #C6D3E6">Privacy Policy</a> · <a href="https://cleanwave-kc.vercel.app/terms" style="color: #C6D3E6">Terms of Service</a></span>
+    <span><a href="https://cleanwave-kc.vercel.app/privacy-policy">Privacy Policy</a> · <a href="https://cleanwave-kc.vercel.app/terms">Terms of Service</a></span>
   </div>
 </footer>
 
+<!-- Sticky mobile bar: hidden while the form is on screen -->
+<div class="sticky" id="sticky" aria-hidden="true">
+  <a class="btn btn-primary" href="#quote" data-cta tabindex="-1">Get My Price</a>
+  <a class="btn btn-light" href="sms:+16204728425" tabindex="-1"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Text Justin</a>
 </div>
 
 <script src="funnel.js"></script>

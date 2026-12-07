@@ -32,7 +32,7 @@ a{color:var(--accent)}
 .st-now{color:#fff}.st-now .st-dot{background:var(--aqua);border-color:var(--aqua);color:var(--navy);animation:pulse 1.8s ease-out infinite}
 .st-line{flex:0 1 60px;height:2px;background:rgba(255,255,255,.2);border-radius:2px;overflow:hidden;position:relative}
 .st-line.fill::after{content:"";position:absolute;inset:0;background:var(--teal);transform-origin:left;animation:grow .9s .3s ease both}
-@media (max-width:640px){.st-line{display:none}}
+@media (max-width:640px){.st-line{display:none}.steps{margin-top:26px;gap:10px 16px}.intro{margin-top:24px}}
 
 .layout{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start;margin-top:-80px;position:relative;z-index:2;padding-bottom:80px}
 .side{flex:1 1 340px;min-width:0;max-width:400px}
@@ -55,6 +55,15 @@ a{color:var(--accent)}
 .spin{width:44px;height:44px;border-radius:50%;border:4px solid #E1E8F2;border-top-color:var(--accent);animation:spin .9s linear infinite}
 .cal-foot{padding:18px 30px;border-top:1px solid var(--line);text-align:center;font-size:14px;color:#5A6B82;background:#FAFCFE}
 
+.intro{display:flex;gap:18px;align-items:center;margin-top:30px;max-width:780px}
+.intro img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:3px solid #5CC6FF;flex:none}
+.intro h1{font-size:clamp(26px,3.6vw,42px);line-height:1.12}
+.intro p{font-size:18px;line-height:1.5;color:#C6D3E6;margin:10px 0 0}
+@media (max-width:640px){.intro{gap:14px;align-items:flex-start}.intro img{width:60px;height:60px}.intro p{font-size:16px}}
+.callme{margin-top:12px}
+.callme button{background:none;border:0;padding:8px 4px;min-height:44px;font:600 15px Inter,system-ui,sans-serif;color:var(--accent);text-decoration:underline;cursor:pointer}
+.callme-ok{display:flex;gap:10px;align-items:flex-start;justify-content:center;text-align:left;max-width:520px;margin:10px auto 0;padding:14px 16px;border-radius:12px;background:#EAF7F4;border:1px solid #BFE6DE;color:#0B4F45;font-size:15px;line-height:1.5}
+.callme-ok svg{flex:none;margin-top:2px}
 .fu{opacity:0;animation:fadeUp .8s cubic-bezier(.2,.7,.2,1) forwards}
 .d1{animation-delay:.08s}.d2{animation-delay:.2s}.d3{animation-delay:.34s}.d4{animation-delay:.48s}
 
@@ -104,9 +113,9 @@ if(p&&p.url&&p.data)fetch(p.url,{method:'POST',keepalive:true,headers:{'Content-
       <a class="brand" href="index.html">
         <span class="brand-logo"><img class="brand-mark" src="img/logo-mark.png" alt="" width="43" height="46"><img class="brand-word" src="img/logo-word.png" alt="CleanWave KC" width="199" height="23"></span>
       </a>
-      <a class="phone" href="tel:+18160000000">
+      <a class="phone" href="tel:+16204728425">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5CC6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-        (816) 000-0000
+        (620) 472-8425
       </a>
     </div>
 
@@ -118,8 +127,13 @@ if(p&&p.url&&p.data)fetch(p.url,{method:'POST',keepalive:true,headers:{'Content-
       <div class="st"><span class="st-dot">3</span>Confirmed</div>
     </div>
 
-    <h1 class="fu d2" style="font-size:clamp(32px,4.2vw,50px);line-height:1.08;margin-top:30px;max-width:760px">Great, you're almost done. <span style="color:#5CC6FF">Pick a time for Justin to visit.</span></h1>
-    <p class="fu d3" style="font-size:18px;line-height:1.6;color:#C6D3E6;margin:16px 0 0;max-width:620px">Your request isn't complete until you book a slot. Choose the day and time that works best, and Justin will meet you on-site for a free 30-minute walkthrough.</p>
+    <div class="intro fu d2">
+      <img src="img/cw-justin-144.webp" alt="Justin Andrade, owner of CleanWave KC" width="144" height="144">
+      <div>
+        <h1>Pick a time for your free 30-minute walkthrough.</h1>
+        <p>You'll get your written price within 24 hours.</p>
+      </div>
+    </div>
   </div>
   <div class="waves" aria-hidden="true">
     <svg class="wave w2" viewBox="0 0 2880 100" preserveAspectRatio="none"><path d="M0 40 C 480 0, 960 80, 1440 40 C 1920 0, 2400 80, 2880 40 V100 H0Z" fill="#5CC6FF" opacity=".35"/></svg>
@@ -133,7 +147,7 @@ if(p&&p.url&&p.data)fetch(p.url,{method:'POST',keepalive:true,headers:{'Content-
     <aside class="side fu d3">
       <div class="card">
         <div style="display:flex;gap:16px;align-items:center">
-          <img src="img/justin.jpg" alt="Justin Andrade" width="72" height="72" style="width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid #5CC6FF;flex:none">
+          <img src="img/cw-justin-144.webp" alt="Justin Andrade" width="72" height="72" style="width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid #5CC6FF;flex:none">
           <div>
             <p style="margin:0;font-size:13px;font-weight:700;color:#5A6B82;text-transform:uppercase;letter-spacing:.06em">You're meeting</p>
             <p style="margin:4px 0 0;font-family:Sora,sans-serif;font-weight:700;font-size:20px">Justin Andrade</p>
@@ -146,7 +160,7 @@ if(p&&p.url&&p.data)fetch(p.url,{method:'POST',keepalive:true,headers:{'Content-
           <div class="meta"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>30 minutes</div>
           <div class="meta"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span>On-site at your facility</div>
           <div class="meta"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12V8H6a2 2 0 0 1 0-4h12v4"/><path d="M4 6v12a2 2 0 0 0 2 2h14v-4"/><path d="M18 12a2 2 0 0 0 0 4h4v-4z"/></svg></span>Free, no obligation</div>
-          <div class="meta"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></span>Written proposal within 48 hours</div>
+          <div class="meta"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></span>Written price within 24 hours</div>
         </div>
         <div style="border-top:1px solid #E1E8F2;margin-top:24px;padding-top:22px">
           <p style="margin:0 0 12px;font-weight:700;font-size:15px">What we'll cover</p>
@@ -160,7 +174,7 @@ if(p&&p.url&&p.data)fetch(p.url,{method:'POST',keepalive:true,headers:{'Content-
       </div>
       <div style="display:flex;gap:14px;align-items:center;margin-top:18px;padding:0 6px;font-size:14px;color:#4A5B73;line-height:1.5">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A64D6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        Fully insured &amp; bonded · Locally owned in Olathe, KS
+        Fully insured · Locally owned in Olathe, KS
       </div>
     </aside>
 
@@ -179,7 +193,10 @@ if(p&&p.url&&p.data)fetch(p.url,{method:'POST',keepalive:true,headers:{'Content-
           <iframe src="https://api.leadconnectorhq.com/widget/booking/O9wIKMDIUpyQUv16Jgum" scrolling="auto" id="O9wIKMDIUpyQUv16Jgum_1793714400" title="Book your CleanWave KC walkthrough"></iframe>
           <script src="https://link.msgsreceived.com/js/form_embed.js" type="text/javascript"></script>
         </div>
-        <div class="cal-foot">None of these times work? <a href="tel:+18160000000">Call or text Justin</a> or <a href="https://api.leadconnectorhq.com/widget/booking/O9wIKMDIUpyQUv16Jgum" target="_blank" rel="noopener">open the calendar in a new tab</a>.</div>
+        <div class="cal-foot">
+          <div class="callme" id="callme"><button type="button" id="callme-btn">Not ready to pick a time? Justin will call you.</button></div>
+          <div class="callme-ok" id="callme-ok" role="status" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#12A594" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Got it, you're all set.</strong> Justin has your details and will call you shortly to find a time that works. Prefer to reach him first? <a href="tel:+16204728425">Call or text Justin</a>.</span></div>
+        </div>
       </div>
     </main>
   </div>
@@ -193,6 +210,18 @@ if(p&&p.url&&p.data)fetch(p.url,{method:'POST',keepalive:true,headers:{'Content-
 </footer>
 
 <script>
+  // "Justin will call you": the lead was already sent to GHL when this page opened, so this only confirms it.
+  (function () {
+    var b = document.getElementById('callme-btn');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      document.getElementById('callme').hidden = true;
+      var ok = document.getElementById('callme-ok');
+      ok.hidden = false;
+      ok.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  })();
+
   // Pass contact details from the quote form (query string) into the booking widget so they're pre-filled.
   (function () {
     var qs = window.location.search;
