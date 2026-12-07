@@ -211,3 +211,111 @@ var META_PIXEL_ID = '2167395890811356';
   }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
   els.forEach(function (el) { io.observe(el); });
 })();
+
+// 3D parallax: the decorations (building, bubbles, spray bottle) drift with the mouse.
+// The form card itself stays still so clicks always land where people aim.
+(function () {
+  var wrap = document.getElementById('quote');
+  if (!wrap || !window.matchMedia) return;
+  if (!window.matchMedia('(pointer: fine)').matches || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var scene = wrap.querySelector('.scene');
+  var art = wrap.querySelector('.cf-head-art');
+  var raf;
+  wrap.addEventListener('mousemove', function (e) {
+    var r = wrap.getBoundingClientRect();
+    var x = (e.clientX - r.left) / r.width - 0.5;
+    var y = (e.clientY - r.top) / r.height - 0.5;
+    cancelAnimationFrame(raf);
+    raf = requestAnimationFrame(function () {
+      if (scene) scene.style.transform = 'translate3d(' + (x * -14).toFixed(1) + 'px,' + (y * -10).toFixed(1) + 'px,0)';
+      if (art) art.style.transform = 'translate3d(' + (x * 10).toFixed(1) + 'px,' + (y * 6).toFixed(1) + 'px,0) rotateY(' + (x * 14).toFixed(1) + 'deg)';
+    });
+  });
+  wrap.addEventListener('mouseleave', function () {
+    cancelAnimationFrame(raf);
+    if (scene) scene.style.transform = '';
+    if (art) art.style.transform = '';
+  });
+})();
+
+// 3D review carousel: rotating ring of Google reviews (desktop); swipeable row on phones
+(function () {
+  var ring = document.getElementById('ring');
+  if (!ring) return;
+  var cards = ring.querySelectorAll('.rcard');
+  var n = cards.length, step = 360 / n, idx = 0, timer;
+  var dotsWrap = document.getElementById('ring-dots');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var dots = [];
+  for (var i = 0; i < n; i++) {
+    (function (k) {
+      var d = document.createElement('button');
+      d.type = 'button'; d.className = 'ring-dot';
+      d.setAttribute('aria-label', 'Show review ' + (k + 1) + ' of ' + n);
+      d.addEventListener('click', function () { show(k); restart(); });
+      dotsWrap.appendChild(d); dots.push(d);
+    })(i);
+  }
+  var turns = 0; // keep rotating in one direction without unwinding
+  function show(k) {
+    var prev = idx;
+    idx = (k + n) % n;
+    var delta = idx - prev;
+    if (delta > n / 2) delta -= n;
+    if (delta < -n / 2) delta += n;
+    turns += delta;
+    ring.style.setProperty('--rot', (-turns * step) + 'deg');
+    cards.forEach(function (c, j) { c.classList.toggle('is-front', j === idx); c.setAttribute('aria-hidden', j === idx ? 'false' : 'true'); });
+    dots.forEach(function (d, j) { d.classList.toggle('on', j === idx); });
+  }
+  function restart() {
+    clearInterval(timer);
+    if (!reduce) timer = setInterval(function () { show(idx + 1); }, 4500);
+  }
+  document.getElementById('ring-prev').addEventListener('click', function () { show(idx - 1); restart(); });
+  document.getElementById('ring-next').addEventListener('click', function () { show(idx + 1); restart(); });
+  var stage = document.getElementById('ring-stage');
+  stage.addEventListener('mouseenter', function () { clearInterval(timer); });
+  stage.addEventListener('mouseleave', restart);
+  // swipe on touch devices with the 3D ring
+  var sx = null;
+  stage.addEventListener('touchstart', function (e) { sx = e.touches[0].clientX; }, { passive: true });
+  stage.addEventListener('touchend', function (e) {
+    if (sx === null) return;
+    var dx = e.changedTouches[0].clientX - sx; sx = null;
+    if (Math.abs(dx) > 40 && window.innerWidth > 760) { show(idx + (dx < 0 ? 1 : -1)); restart(); }
+  });
+  show(0);
+  if (window.innerWidth > 760) restart();
+  else cards.forEach(function (c) { c.removeAttribute('aria-hidden'); });
+})();
+
+// Industries: glass cards flip in on scroll, tilt in 3D toward the cursor, light follows the mouse
+(function () {
+  var cards = document.querySelectorAll('.gcard');
+  if (!cards.length) return;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) { cards.forEach(function (c) { c.classList.add('in'); c.style.opacity = 1; }); }
+  else {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.2 });
+    cards.forEach(function (c) { io.observe(c); });
+  }
+  if (reduce || !window.matchMedia('(pointer: fine)').matches) return;
+  cards.forEach(function (c) {
+    var raf;
+    c.addEventListener('mousemove', function (e) {
+      var r = c.getBoundingClientRect();
+      var x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(function () {
+        c.style.animation = 'none'; c.style.opacity = 1;
+        c.style.transform = 'rotateY(' + ((x - 0.5) * 14).toFixed(2) + 'deg) rotateX(' + ((0.5 - y) * 12).toFixed(2) + 'deg) translateZ(10px)';
+        c.style.setProperty('--mx', (x * 100).toFixed(1) + '%');
+        c.style.setProperty('--my', (y * 100).toFixed(1) + '%');
+      });
+    });
+    c.addEventListener('mouseleave', function () { cancelAnimationFrame(raf); c.style.transform = 'none'; });
+  });
+})();
