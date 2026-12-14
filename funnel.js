@@ -1,9 +1,14 @@
 /* CleanWave KC funnel (/apply): 8-step quote form, sticky mobile CTA, scroll reveal.
  *
- * On submit the lead is saved to sessionStorage ('cw_pending_lead') and the visitor goes straight to the
- * booking page, which posts it once to the GHL inbound webhook below (WF1 - New Lead Intake).
- * Field names sent to GHL must not change: the WF1 "Create/Update Contact" step is mapped to them.
+ * Two webhooks go to GoHighLevel:
+ *  1. GHL_PARTIAL_WEBHOOK_URL ("WF0 - Funnel Partial Lead"): fires the moment step 1 (name, company, phone,
+ *     email) is completed, whether or not the visitor finishes the form. lead_stage = "partial".
+ *  2. GHL_WEBHOOK_URL ("WF1 - New Lead Intake"): the full form. On submit the lead is saved to sessionStorage
+ *     ('cw_pending_lead') and the visitor goes straight to the booking page, which posts it once.
+ *     lead_stage = "complete".
+ * Field names sent to GHL must not change: the workflows' "Create/Update Contact" steps are mapped to them.
  */
+var GHL_PARTIAL_WEBHOOK_URL = '';
 var GHL_WEBHOOK_URL = 'https://services.leadconnectorhq.com/hooks/JgqazA9K8zxUtR2rZezR/webhook-trigger/d50bf8da-8275-4fed-9d60-32f199e4148f';
 var BOOKING_PAGE = 'book.html';
 var META_PIXEL_ID = '2167395890811356';
@@ -12,7 +17,7 @@ var META_PIXEL_ID = '2167395890811356';
   var form = document.getElementById('qf');
   if (!form) return;
   var TOTAL = 8;
-  var STEP_NAMES = { 1: 'facility', 2: 'frequency', 3: 'square_footage', 4: 'current_cleaner', 5: 'start_timeline', 6: 'postal_code', 7: 'role', 8: 'contact' };
+  var STEP_NAMES = { 1: 'contact', 2: 'facility', 3: 'frequency', 4: 'square_footage', 5: 'current_cleaner', 6: 'start_timeline', 7: 'role', 8: 'postal_code' };
   var answers = {};
   var current = '1';
   var history = [];
@@ -61,7 +66,7 @@ var META_PIXEL_ID = '2167395890811356';
   function next() {
     var n = parseInt(current, 10);
     stepDone(n);
-    if (current === '1' && answers.facility === 'Residential home') return go('res');
+    if (current === '2' && answers.facility === 'Residential home') return go('res');
     if (n < TOTAL) go(n + 1);
   }
 
@@ -91,21 +96,58 @@ var META_PIXEL_ID = '2167395890811356';
     b.addEventListener('click', function () {
       delete answers.facility;
       form.querySelectorAll('[data-group="facility"] button').forEach(function (x) { x.classList.remove('on'); x.setAttribute('aria-pressed', 'false'); });
-      history = [];
-      go(1, true);
+      history = ['1'];
+      go(2, true);
     });
   });
 
-  // ZIP step
-  function zipNext() {
-    var zip = form.postal_code.value.trim();
-    if (!/^\d{5}$/.test(zip)) { form.postal_code.focus(); return showErr('Enter your 5-digit ZIP code.'); }
-    answers.postal_code = zip;
+  // Step 1: contact details. Valid details are sent to GHL right away (webhook 1), then the questions start.
+  var sentPartial = '';
+  function contactValid() {
+    var f = form;
+    var need = ['first_name', 'company_name', 'phone', 'email'].filter(function (n) { return !f[n].value.trim(); });
+    if (need.length) { f[need[0]].focus(); showErr('Please fill in all four fields so Justin can send your price.'); return false; }
+    if (f.phone.value.replace(/\D/g, '').length < 10) { f.phone.focus(); showErr('Enter a 10-digit mobile number.'); return false; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim())) { f.email.focus(); showErr('Enter a valid email address.'); return false; }
+    return true;
+  }
+  function contactData() {
+    var f = form;
+    return {
+      first_name: f.first_name.value.trim(),
+      last_name: '',
+      company_name: f.company_name.value.trim(),
+      email: f.email.value.trim(),
+      phone: f.phone.value.trim(),
+      sms_consent: f.sms_consent.checked ? 'yes' : 'no',
+      source: 'Walkthrough Funnel'
+    };
+  }
+  function sendPartial() {
+    if (!GHL_PARTIAL_WEBHOOK_URL) return;
+    var data = contactData();
+    var key = JSON.stringify(data);
+    if (key === sentPartial) return;            // already sent these exact details
+    sentPartial = key;
+    data.lead_stage = 'partial';
+    var attr = attribution();
+    Object.keys(attr).forEach(function (k) { if (k !== 'v') data[k] = attr[k]; });
+    data.ad_variant = attr.v || 'default';
+    data.landing_page = window.location.pathname;
+    try {
+      fetch(GHL_PARTIAL_WEBHOOK_URL, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) }).catch(function () {});
+    } catch (e) {}
+  }
+  function contactNext() {
+    if (!contactValid()) return;
+    sendPartial();
     next();
   }
-  form.querySelectorAll('[data-zip-next]').forEach(function (b) { b.addEventListener('click', zipNext); });
+  form.querySelectorAll('[data-contact-next]').forEach(function (b) { b.addEventListener('click', contactNext); });
+  stepEl('1').querySelectorAll('input').forEach(function (inp) { inp.addEventListener('input', hideErr); });
+
+  // Final step: ZIP
   form.postal_code.addEventListener('input', function () { this.value = this.value.replace(/\D/g, '').slice(0, 5); hideErr(); });
-  stepEl('8').querySelectorAll('input').forEach(function (inp) { inp.addEventListener('input', hideErr); });
 
   setProgress();
 
@@ -124,24 +166,16 @@ var META_PIXEL_ID = '2167395890811356';
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var f = form;
-    if (current === '6') return zipNext();   // Enter pressed in the ZIP box
+    if (current === '1') return contactNext();   // Enter pressed on the contact step
     if (current !== '8') return;
-    var need = ['first_name', 'company_name', 'phone', 'email'].filter(function (n) { return !f[n].value.trim(); });
-    if (need.length) { f[need[0]].focus(); return showErr('Please fill in all four fields so Justin can send your price.'); }
-    if (f.phone.value.replace(/\D/g, '').length < 10) { f.phone.focus(); return showErr('Enter a 10-digit mobile number.'); }
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim())) { f.email.focus(); return showErr('Enter a valid email address.'); }
+    var zip = f.postal_code.value.trim();
+    if (!/^\d{5}$/.test(zip)) { f.postal_code.focus(); return showErr('Enter your 5-digit ZIP code.'); }
+    answers.postal_code = zip;
 
-    var data = {
-      first_name: f.first_name.value.trim(),
-      last_name: '',
-      company_name: f.company_name.value.trim(),
-      email: f.email.value.trim(),
-      phone: f.phone.value.trim(),
-      role: answers.role || '',
-      postal_code: f.postal_code.value.trim(),
-      sms_consent: f.sms_consent.checked ? 'yes' : 'no',
-      source: 'Walkthrough Funnel'
-    };
+    var data = contactData();
+    data.role = answers.role || '';
+    data.postal_code = zip;
+    data.lead_stage = 'complete';
     Object.keys(answers).forEach(function (k) { data[k] = answers[k]; });
     var attr = attribution();
     Object.keys(attr).forEach(function (k) { if (k !== 'v') data[k] = attr[k]; });
