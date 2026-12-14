@@ -8,7 +8,7 @@
  *     lead_stage = "complete".
  * Field names sent to GHL must not change: the workflows' "Create/Update Contact" steps are mapped to them.
  */
-var GHL_PARTIAL_WEBHOOK_URL = '';
+var GHL_PARTIAL_WEBHOOK_URL = 'https://services.leadconnectorhq.com/hooks/JgqazA9K8zxUtR2rZezR/webhook-trigger/9120a2ed-97e5-4b4f-a3e8-ec400e287a1d';
 var GHL_WEBHOOK_URL = 'https://services.leadconnectorhq.com/hooks/JgqazA9K8zxUtR2rZezR/webhook-trigger/d50bf8da-8275-4fed-9d60-32f199e4148f';
 var BOOKING_PAGE = 'book.html';
 var META_PIXEL_ID = '2167395890811356';
